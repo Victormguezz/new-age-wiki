@@ -243,23 +243,21 @@
             "Ren is a super soldier. Eden Foundry engineered her body for peak performance, far beyond a normal human's."
           ],
           "list": [
-            "**Strength:** Superhuman, A-rank.",
-            "**Speed and agility:** A-rank. In her baseline state, she can reach 20 to 35 km/h under suitable conditions. She is agile.",
+            "**Strength:** Superhuman, A-rank at baseline. In Genesis Surge, it becomes far more pronounced and massive, reaching S- rank.",
+            "**Speed and agility:** A-rank. She is agile.",
             "**Stamina:** Exceptional (A+). Her body is adapted to keep up a very high work rate for a long time.",
-            "**Durability:** She has massive resistance. She withstands falls and distributed damage. She can survive controlled-scale explosions, such as grenades or mines, though they leave her badly hurt.",
+            "**Durability:** She has massive resistance. She withstands falls and blunt impacts. She can survive small explosions, such as grenades or mines, though they leave her badly hurt.",
             "**Senses:** Her eardrums can withstand high frequencies. She can hear through heavy gunfire without protection and keep hearing well. She is not easily blinded.",
             "**Weakness to piercing damage:** Bullets and knives can still injure her.",
             "**Morphological manipulation:** Ren can alter her body's shape temporarily and to a moderate degree. She is not a shapeshifter. She reshapes her own structure and does not take another form."
-          ],
-          "children": [
-            {
-              "id": "genesis-surge",
-              "title": "Genesis Surge",
-              "kanji": "ジェネシス・サージ, Jeneshisu Sāji",
-              "paras": [
-                "Ren can temporarily raise her physical abilities above her passive baseline. In this state her speed reaches 40 to 65 km/h, and her body can emit energy to a limited degree. It is highly demanding. She cannot sustain it indefinitely, and she tires faster while it is active."
-              ]
-            }
+          ]
+        },
+        {
+          "id": "genesis-surge",
+          "title": "Genesis Surge",
+          "kanji": "ジェネシス・サージ, Jeneshisu Sāji",
+          "paras": [
+            "Ren can temporarily raise her physical abilities above her passive baseline. Her strength reaches S- rank and her speed reaches A+. Her body can also emit energy to a limited degree. The state is costly to maintain, and she cannot sustain it indefinitely. Once it ends, she is drained of reserves. Her performance can drop as low as B-rank until she recovers with good nutrition and rest."
           ]
         },
         {
@@ -374,7 +372,7 @@
       "id": "combat-rating",
       "title": "Combat Rating",
       "paras": [
-        "At the start of the series, Ren is A-rank in raw physical ability and B-rank in technique. She is not unbeatable. The elite mercenaries she faces counter her abilities. Her bubbles are not lethal, and Assimilation is not a strong combat power in itself."
+        "At the start of the series, Ren is A-rank in raw physical ability and B-rank in technique. She is not unbeatable. The elite mercenaries she faces counter her abilities. Her bubbles are not lethal, and Assimilation is not a strong combat power in itself. In Genesis Surge, Ren's strength reaches S- rank, and she can use massive force and project energy. She cannot sustain it, and afterward her performance can fall sharply."
       ]
     },
     {
@@ -382,6 +380,8 @@
       "title": "Limitations",
       "list": [
         "Her body is still developing, and she lacks experience using her powers in real conflicts.",
+        "Piercing damage, such as bullets and knives, can still injure her.",
+        "Genesis Surge is costly. Afterward Ren is exhausted, and she needs food and rest to recover.",
         "Assimilation has capacity limits, a time limit for complex bodies, and a heavy energy cost.",
         "Assimilation adds weight, which can reduce her speed.",
         "Damage is shared with anyone she carries.",
