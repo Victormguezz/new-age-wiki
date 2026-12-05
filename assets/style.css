@@ -115,7 +115,7 @@ a{color:var(--link)}
 .wk-toc ol ol{padding-left:1.1rem;margin:0}
 .wk-tocl{display:block;width:100%;text-align:left;padding:.12rem 0;color:var(--text)}
 .wk-tocl:hover,.wk-tocl.active{color:var(--accent)}
-.wk-link{color:var(--link);text-decoration:underline;text-align:left;font:inherit}
+.wk-link{color:var(--link);text-decoration:underline;text-align:left;font:inherit;cursor:pointer}
 .wk-link:hover{color:var(--accent)}
 .wk-toc .n{color:var(--muted);margin-right:.35rem}
 

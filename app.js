@@ -26,7 +26,7 @@ const plain = s => String(s).replace(/\*+/g, '').replace(/\[\[[^|\]]*\|([^\]]*)\
 
 // inline markup: **bold**, *italic*, [[sectionId|label]] internal link
 const md = s => esc(s)
-  .replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, '<button type="button" class="wk-link wk-goto" data-goto="$1">$2</button>')
+  .replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, '<span role="link" tabindex="0" class="wk-link wk-goto" data-goto="$1">$2</span>')
   .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
   .replace(/\*(.+?)\*/g, '<em>$1</em>');
 
@@ -81,8 +81,8 @@ function infoValue(row) {
   if (row.list) {
     const items = row.list.map(i => {
       const m = /^@(\S+)\s+(.*)$/.exec(i);
-      if (m) return `<li><button type="button" class="wk-link wk-person" data-person="${esc(m[1])}">${md(m[2])}</button></li>`;
-      return row.link ? `<li><button type="button" class="wk-link wk-goto" data-goto="${esc(row.link)}">${md(i)}</button></li>` : `<li>${md(i)}</li>`;
+      if (m) return `<li><span role="link" tabindex="0" class="wk-link wk-person" data-person="${esc(m[1])}">${md(m[2])}</span></li>`;
+      return row.link ? `<li><span role="link" tabindex="0" class="wk-link wk-goto" data-goto="${esc(row.link)}">${md(i)}</span></li>` : `<li>${md(i)}</li>`;
     });
     const long = items.length > 4;
     const shown = long ? items.slice(0, 3) : items;
@@ -296,6 +296,7 @@ document.addEventListener('click', e => {
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') { closeLb(); closePanel(); $('#search-results').hidden = true; }
   if (!$('#lightbox').hidden) { if (e.key === 'ArrowLeft') openLb(lbIdx - 1); if (e.key === 'ArrowRight') openLb(lbIdx + 1); }
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('[role="link"]')) { e.preventDefault(); e.target.click(); }
   const tab = e.target.closest && e.target.closest('.wk-tab');
   if (tab && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) {
     const i = TABS.indexOf(tab.dataset.nav) + (e.key === 'ArrowRight' ? 1 : -1);
@@ -307,6 +308,6 @@ $('#search').addEventListener('input', e => doSearch(e.target.value));
 window.addEventListener('hashchange', route);
 window.addEventListener('scroll', () => $('#topbar').classList.toggle('compact', window.scrollY > 60), {passive: true});
 
-fetch('data.json').then(r => r.json()).then(d => { state.data = d; chrome(); route(); })
+fetch('data.json', {cache: 'no-cache'}).then(r => r.json()).then(d => { state.data = d; chrome(); route(); })
   .catch(err => { $('#article').textContent = 'Failed to load data.json: ' + err; });
 })();
