@@ -185,18 +185,18 @@
               "@kazama-lilith Kazama Lilith",
               "@akira Akira Akashi",
               "@kenji-akashi Kenji Akashi",
-              "@row-arai-kotone Arai Kotone",
-              "@row-ishida-soma Ishida Sōma",
-              "@row-kisaragi-yui Kisaragi Yui",
-              "@row-kurosawa-hiroto Kurosawa Hiroto",
-              "@row-sakamoto-ryunosuke Sakamoto Ryūnosuke",
-              "@row-tsukishiro-mio Tsukishiro Mio",
-              "@row-hayashi-koki Hayashi Kōki",
-              "@row-fujimori-nanami Fujimori Nanami",
-              "@row-mizuki-haruka Mizuki Haruka",
-              "@row-minase-itsuki Minase Itsuki",
-              "@row-elena-hartmann Elena Hartmann",
-              "@row-daniel-whitmore Daniel Whitmore"
+              "@arai-kotone Arai Kotone",
+              "@ishida-soma Ishida Sōma",
+              "@kisaragi-yui Kisaragi Yui",
+              "@kurosawa-hiroto Kurosawa Hiroto",
+              "@sakamoto-ryunosuke Sakamoto Ryūnosuke",
+              "@tsukishiro-mio Tsukishiro Mio",
+              "@hayashi-koki Hayashi Kōki",
+              "@fujimori-nanami Fujimori Nanami",
+              "@mizuki-haruka Mizuki Haruka",
+              "@minase-itsuki Minase Itsuki",
+              "@elena-hartmann Elena Hartmann",
+              "@daniel-whitmore Daniel Whitmore"
             ]
           },
           {
@@ -601,14 +601,14 @@
             "name": "Arai Kotone",
             "g": "F",
             "kanji": "荒井 琴音",
-            "id": "row-arai-kotone"
+            "link": "arai-kotone"
           },
           {
             "n": 2,
             "name": "Ishida Sōma",
             "g": "M",
             "kanji": "石田 颯真",
-            "id": "row-ishida-soma"
+            "link": "ishida-soma"
           },
           {
             "n": 3,
@@ -621,21 +621,21 @@
             "name": "Kisaragi Yui",
             "g": "F",
             "kanji": "如月 結衣",
-            "id": "row-kisaragi-yui"
+            "link": "kisaragi-yui"
           },
           {
             "n": 5,
             "name": "Kurosawa Hiroto",
             "g": "M",
             "kanji": "黒澤 大翔",
-            "id": "row-kurosawa-hiroto"
+            "link": "kurosawa-hiroto"
           },
           {
             "n": 6,
             "name": "Sakamoto Ryūnosuke",
             "g": "M",
             "kanji": "坂本 龍之介",
-            "id": "row-sakamoto-ryunosuke"
+            "link": "sakamoto-ryunosuke"
           },
           {
             "n": 7,
@@ -648,47 +648,47 @@
             "name": "Tsukishiro Mio",
             "g": "F",
             "kanji": "月城 澪",
-            "id": "row-tsukishiro-mio"
+            "link": "tsukishiro-mio"
           },
           {
             "n": 9,
             "name": "Hayashi Kōki",
             "g": "M",
             "kanji": "林 光輝",
-            "id": "row-hayashi-koki"
+            "link": "hayashi-koki"
           },
           {
             "n": 10,
             "name": "Fujimori Nanami",
             "g": "F",
             "kanji": "藤森 七海",
-            "id": "row-fujimori-nanami"
+            "link": "fujimori-nanami"
           },
           {
             "n": 11,
             "name": "Mizuki Haruka",
             "g": "F",
             "kanji": "水城 遥",
-            "id": "row-mizuki-haruka"
+            "link": "mizuki-haruka"
           },
           {
             "n": 12,
             "name": "Minase Itsuki",
             "g": "M",
             "kanji": "水無瀬 樹",
-            "id": "row-minase-itsuki"
+            "link": "minase-itsuki"
           },
           {
             "n": 13,
             "name": "Elena Hartmann",
             "g": "F",
-            "id": "row-elena-hartmann"
+            "link": "elena-hartmann"
           },
           {
             "n": 14,
             "name": "Daniel Whitmore",
             "g": "M",
-            "id": "row-daniel-whitmore"
+            "link": "daniel-whitmore"
           }
         ]
       },
@@ -707,35 +707,35 @@
             "rows": [
               {
                 "name": "Arai Kotone",
-                "link": "row-arai-kotone",
+                "link": "arai-kotone",
                 "img": "",
                 "callRen": "",
                 "renCalls": ""
               },
               {
                 "name": "Ishida Sōma",
-                "link": "row-ishida-soma",
+                "link": "ishida-soma",
                 "img": "",
                 "callRen": "",
                 "renCalls": ""
               },
               {
                 "name": "Kisaragi Yui",
-                "link": "row-kisaragi-yui",
+                "link": "kisaragi-yui",
                 "img": "",
                 "callRen": "",
                 "renCalls": ""
               },
               {
                 "name": "Kurosawa Hiroto",
-                "link": "row-kurosawa-hiroto",
+                "link": "kurosawa-hiroto",
                 "img": "",
                 "callRen": "",
                 "renCalls": ""
               },
               {
                 "name": "Sakamoto Ryūnosuke",
-                "link": "row-sakamoto-ryunosuke",
+                "link": "sakamoto-ryunosuke",
                 "img": "",
                 "callRen": "",
                 "renCalls": ""
@@ -749,55 +749,161 @@
               },
               {
                 "name": "Tsukishiro Mio",
-                "link": "row-tsukishiro-mio",
+                "link": "tsukishiro-mio",
                 "img": "",
                 "callRen": "",
                 "renCalls": ""
               },
               {
                 "name": "Hayashi Kōki",
-                "link": "row-hayashi-koki",
+                "link": "hayashi-koki",
                 "img": "",
                 "callRen": "",
                 "renCalls": ""
               },
               {
                 "name": "Fujimori Nanami",
-                "link": "row-fujimori-nanami",
+                "link": "fujimori-nanami",
                 "img": "",
                 "callRen": "",
                 "renCalls": ""
               },
               {
                 "name": "Mizuki Haruka",
-                "link": "row-mizuki-haruka",
+                "link": "mizuki-haruka",
                 "img": "",
                 "callRen": "",
                 "renCalls": ""
               },
               {
                 "name": "Minase Itsuki",
-                "link": "row-minase-itsuki",
+                "link": "minase-itsuki",
                 "img": "",
                 "callRen": "",
                 "renCalls": ""
               },
               {
                 "name": "Elena Hartmann",
-                "link": "row-elena-hartmann",
+                "link": "elena-hartmann",
                 "img": "",
                 "callRen": "",
                 "renCalls": ""
               },
               {
                 "name": "Daniel Whitmore",
-                "link": "row-daniel-whitmore",
+                "link": "daniel-whitmore",
                 "img": "",
                 "callRen": "",
                 "renCalls": ""
               }
             ]
           }
+        },
+        {
+          "id": "arai-kotone",
+          "name": "Arai Kotone",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Arai Kotone is a student in Ren's class."
+          ],
+          "kanji": "荒井 琴音"
+        },
+        {
+          "id": "ishida-soma",
+          "name": "Ishida Sōma",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Ishida Sōma is a student in Ren's class."
+          ],
+          "kanji": "石田 颯真"
+        },
+        {
+          "id": "kisaragi-yui",
+          "name": "Kisaragi Yui",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Kisaragi Yui is a student in Ren's class."
+          ],
+          "kanji": "如月 結衣"
+        },
+        {
+          "id": "kurosawa-hiroto",
+          "name": "Kurosawa Hiroto",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Kurosawa Hiroto is a student in Ren's class."
+          ],
+          "kanji": "黒澤 大翔"
+        },
+        {
+          "id": "sakamoto-ryunosuke",
+          "name": "Sakamoto Ryūnosuke",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Sakamoto Ryūnosuke is a student in Ren's class."
+          ],
+          "kanji": "坂本 龍之介"
+        },
+        {
+          "id": "tsukishiro-mio",
+          "name": "Tsukishiro Mio",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Tsukishiro Mio is a student in Ren's class."
+          ],
+          "kanji": "月城 澪"
+        },
+        {
+          "id": "hayashi-koki",
+          "name": "Hayashi Kōki",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Hayashi Kōki is a student in Ren's class."
+          ],
+          "kanji": "林 光輝"
+        },
+        {
+          "id": "fujimori-nanami",
+          "name": "Fujimori Nanami",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Fujimori Nanami is a student in Ren's class."
+          ],
+          "kanji": "藤森 七海"
+        },
+        {
+          "id": "mizuki-haruka",
+          "name": "Mizuki Haruka",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Mizuki Haruka is a student in Ren's class."
+          ],
+          "kanji": "水城 遥"
+        },
+        {
+          "id": "minase-itsuki",
+          "name": "Minase Itsuki",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Minase Itsuki is a student in Ren's class."
+          ],
+          "kanji": "水無瀬 樹"
+        },
+        {
+          "id": "elena-hartmann",
+          "name": "Elena Hartmann",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Elena Hartmann is a student in Ren's class."
+          ]
+        },
+        {
+          "id": "daniel-whitmore",
+          "name": "Daniel Whitmore",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Daniel Whitmore is a student in Ren's class."
+          ]
         }
       ]
     },
