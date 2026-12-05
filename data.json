@@ -1,0 +1,181 @@
+{
+  "site": {
+    "name": "Into the New Age of Heroes Wiki",
+    "series": "Into the New Age of Heroes",
+    "menu": [
+      {"id": "overview", "label": "Characters"},
+      {"id": "plot", "label": "Story"},
+      {"id": "relationships", "label": "Community"},
+      {"id": "gallery", "label": "Media"}
+    ]
+  },
+  "character": {
+    "name": "Kamiya Ren",
+    "title": "Ren Kamiya",
+    "categories": ["Characters", "Females", "Super Soldiers", "Protagonists"],
+    "spoilerNotice": "This article contains **SPOILERS** for the story. Read this page at your own risk.",
+    "intro": [
+      "**Kamiya Ren** (神谷 蓮, *Kamiya Ren*), also known as **Genesis** (ジェネシス, *Jeneshisu*), is the female protagonist of *Into the New Age of Heroes*. She is a girl created in a laboratory by Eden Foundry, a secret program that ran illegal military experiments. She was engineered to be a super soldier.",
+      "Ren debuts at age 14 and is 15 at the current point of the series. Her genes were artificially modified through bioengineering, which gave her a set of abilities known as the Genesis Complex."
+    ],
+    "spoilerIntro": {
+      "title": "Spoilers Ahead!",
+      "text": "After meeting Suzuki Rin, a boy born without powers, she gives him the super-soldier serum that Eden Foundry developed, and both escape. Takara Shin, an affiliate with political and military influence and the main antagonist of the first season, then seeks to capture them. The heroes and national security take them into custody and send them to Fairhaven Institute, a maximum-security school for training elite heroes."
+    },
+    "portraits": [
+      {"id": "anime", "label": "Anime", "src": "assets/img/ren-fairhaven-anime.jpg", "alt": "Ren in her Fairhaven Institute uniform (anime)", "light": true},
+      {"id": "manga", "label": "Manga", "src": "assets/img/ren-fairhaven-manga.jpg", "alt": "Ren in her Fairhaven Institute uniform (manga)", "light": true}
+    ],
+    "versions": [
+      {"id": "debut", "label": "Debut", "enabled": false, "overrides": {"age": "14"}},
+      {"id": "standard", "label": "Standard", "enabled": true, "overrides": {"age": "15"}}
+    ],
+    "infobox": [
+      {"title": "Biographical Information", "open": true, "rows": [
+        {"k": "Name", "v": "Kamiya Ren"},
+        {"k": "Kanji Name", "v": "神谷 蓮"},
+        {"k": "Rōmaji Name", "v": "Kamiya Ren", "italic": true},
+        {"k": "Alias", "v": "Genesis (ジェネシス, *Jeneshisu*)"}
+      ]},
+      {"title": "Characteristics", "open": true, "rows": [
+        {"k": "Species", "v": "Super soldier (bioengineered human)"},
+        {"k": "Gender", "v": "Female"},
+        {"k": "Age", "v": "15 (14 at debut)", "versionField": "age"},
+        {"k": "Height", "v": "159 cm (5'2½\")"},
+        {"k": "Hair Color", "v": "Pale cyan"},
+        {"k": "Eye Color", "v": "Cyan"},
+        {"k": "Citizenship", "v": "Japanese"},
+        {"k": "Abilities", "list": ["Genesis Complex", "Enhanced Physiology", "Morphological Manipulation", "Bubble Generation", "Assimilation", "Life Support"], "link": "abilities"}
+      ]},
+      {"title": "Professional Status", "open": true, "rows": [
+        {"k": "Occupation", "list": ["Student", "Super soldier"]},
+        {"k": "Affiliation", "list": ["Fairhaven Institute", "Eden Foundry *(formerly)*"]}
+      ]},
+      {"title": "Relationships", "open": true, "rows": [
+        {"k": "Family", "list": ["Unknown biological parents", "Unknown biological siblings", "@kamiya-gen Kamiya Gen *(adoptive father; formerly her guardian)*", "Eden Foundry scientists *(formerly)*"]},
+        {"k": "Friends", "list": ["@suzuki-rin Suzuki Rin"]},
+        {"k": "Enemies", "list": ["@adam Adam", "@leon-richer Leon Richer", "@takara-shin Takara Shin"]}
+      ]}
+    ]
+  },
+  "sections": [
+    {"id": "appearance", "title": "Appearance", "paras": [
+      "Ren is a girl with a lean, muscular build, with defined arms, shoulders and legs. She is 159 cm (5'2½\") tall. Her body was engineered to be strong, and training has developed it further.",
+      "She has short, tousled, spiky hair in pale cyan, with uneven bangs. Her eyes are large and cyan. Her skin is naturally fair, and her exposed skin is lightly tanned.",
+      "She is expressive. She often wears a gentle smile or a cheerful grin. When she is focused, she looks thoughtful or determined, and when she is worn out, she looks tired. She stands with confidence, sometimes with her hands on her hips or her arms crossed."
+    ], "children": [
+      {"id": "appearance-debut", "title": "Debut", "paras": [
+        "During her escape, she wears athletic clothing with an unbuttoned white lab coat over it. The clothing is a black sports top, dark shorts and white and gray sneakers. For training, she wraps her hands and wears wrist supports."
+      ]},
+      {"id": "appearance-fairhaven", "title": "Fairhaven Institute", "paras": [
+        "She wears the school uniform. It is a navy blazer with white trim over a dark gray sweater vest and a white shirt. She wears a dark tie, a gray pleated skirt, black knee socks and brown loafers. She carries a navy shoulder bag.",
+        "During assimilation, she shapes her body to keep her clothing protected. See [[abilities|Assimilation]]."
+      ]}
+    ]},
+    {"id": "personality", "title": "Personality", "stub": "This section is incomplete. Personality details will be added soon.", "paras": []},
+    {"id": "abilities", "title": "Abilities", "paras": [
+      "**Genesis Complex** (ジェネシス・コンプレックス, *Jeneshisu Konpurekkusu*) is the collective name for all of Ren's powers. Eden Foundry created it through bioengineering. The name refers to the way she was made. Her powers are fully developed, although her body is still growing."
+    ], "children": [
+      {"id": "enhanced-physiology", "title": "Enhanced Physiology", "paras": [
+        "Ren is a super soldier. Her body was engineered to be stronger and tougher than a normal human's. Her strength and speed are A-rank, and her stamina is exceptional. She is agile and highly resistant. Her body is still developing at 15, so she has not reached her full potential."
+      ]},
+      {"id": "morphological-manipulation", "title": "Morphological Manipulation", "paras": [
+        "Ren can alter her body's shape temporarily and to a moderate degree. She is not a shapeshifter. She reshapes her own structure and does not take another form."
+      ]},
+      {"id": "bubble-generation", "title": "Bubble Generation", "paras": [
+        "Her creators gave her this power as a birthday gift after they saw how much she liked bubbles. She creates energy bubbles that look identical to soap bubbles. They are harmless and cannot be used to attack. Ren uses them to distract, hide, get ahead of opponents and gain small advantages."
+      ]},
+      {"id": "assimilation", "title": "Assimilation", "paras": [
+        "Ren can temporarily and reversibly absorb living humans into her body."
+      ], "children": [
+        {"id": "assimilation-process", "title": "Process", "paras": ["She needs direct body-to-body contact for a couple of seconds. The target can react and try to stop her. The person disappears and is reorganized inside her. She stores their exact biology so she can restore them cleanly. They stay unconscious, and she cannot read their memories."]},
+        {"id": "assimilation-objects", "title": "Objects", "paras": ["It works properly only on humans. A lone object would be damaged and lose its information, then broken down at the molecular level and expelled. Objects the target carries, such as equipment, are rejected. They change state as if they were about to be absorbed, but they are not. They end up rearranged around her. She can keep a person's clothing and equipment safe, for example for an ally or a civilian."]},
+        {"id": "assimilation-interrupted", "title": "Interrupted assimilation", "paras": ["If she breaks contact before the process finishes, the person is repositioned in the space around her, structurally unchanged. This can let them escape. She can also use it to reposition and strip their equipment, which disarms them."]},
+        {"id": "assimilation-capacity", "title": "Capacity", "paras": ["She can hold 2 or 3 people safely, and up to 5 or 6 at most. A person with a complex body lowers that limit. Holding such a person lasts about an hour at most and leaves her exhausted."]},
+        {"id": "assimilation-mass", "title": "Mass", "paras": ["Each assimilated person adds mass. She becomes heavier and can become slower. Her morphology helps her adapt, but it remains a factor."]},
+        {"id": "assimilation-damage", "title": "Shared damage", "paras": ["If Ren is hit, the person inside is hit too. They are usually less resistant, so they suffer more."]},
+        {"id": "assimilation-uses", "title": "Uses", "paras": ["Containment, capture, neutralization, rescue and medical stabilization."]}
+      ]},
+      {"id": "life-support", "title": "Life Support", "paras": [
+        "Ren stabilizes herself and anyone she assimilates. She keeps vital signs, oxygen and immune compatibility steady and prevents lasting after-effects. She can act as a temporary intensive care unit, suspending a person's condition and improving it slightly until medical care arrives. It costs a lot of energy and does not replace a doctor."
+      ]},
+      {"id": "temporary-powers", "title": "Temporary Powers", "paras": [
+        "While a person is assimilated, Ren can manifest their powers as her own. This does not give her mastery. She may use a power clumsily, avoid it because she does not know how to use it, or use it well. The result varies, but it is a significant advantage."
+      ], "list": [
+        "The assimilated person's unconscious brain holds the power, so it does not use up her capacity. Ren runs it through her own brain. This is heavy for her body, and she can overload.",
+        "She cannot take in all of a person's power. Results are not additive. Her speed or resistance can drop below her own, and her strength can vary.",
+        "A person with many powers or a heavily modified body strains her to the limit. She should avoid using their powers.",
+        "The powers last only while the person is assimilated."
+      ]}
+    ]},
+    {"id": "skills", "title": "Skills", "list": [
+      "**Intelligence:** Ren has a quick, curious mind. She builds strategies around her bubbles.",
+      "**Technique:** She is trained and not a novice, but she is not a master of combat. Her genetic potential is high, and she recovers well from setbacks. She does not yet make the most of her physical abilities. Opponents with A-rank or S-rank technique can exploit that.",
+      "**Combat experience:** She has little experience in real conflicts."
+    ]},
+    {"id": "stats", "title": "Stats", "stats": true},
+    {"id": "equipment", "title": "Equipment", "paras": [
+      "Ren has no specialized gear. She wears ordinary clothing. During assimilation she shapes her body to keep her clothing protected."
+    ]},
+    {"id": "combat-rating", "title": "Combat Rating", "paras": [
+      "At the start of the series, Ren is A-rank in raw physical ability and B-rank in technique. She is not unbeatable. The elite mercenaries she faces counter her abilities. Her bubbles are not lethal, and Assimilation is not a strong combat power in itself."
+    ]},
+    {"id": "limitations", "title": "Limitations", "list": [
+      "Her body is still developing, and she lacks experience using her powers in real conflicts.",
+      "Assimilation has capacity limits, a time limit for complex bodies, and a heavy energy cost.",
+      "Assimilation adds weight, which can reduce her speed.",
+      "Damage is shared with anyone she carries.",
+      "She does not master the powers of those she assimilates."
+    ]},
+    {"id": "etymology", "title": "Etymology", "stub": "This section is a stub. Name meanings below are the literal kanji readings.", "list": [
+      "**Ren** (蓮) means \"lotus\".",
+      "**Kamiya** (神谷) means \"god\" (神) and \"valley\" (谷).",
+      "**Genesis** is the alias given to her, a reference to the way she was made."
+    ]}
+  ],
+  "stats": {
+    "tabs": [
+      {"id": "s1", "label": "Season 1", "scale": "E – S", "cells": [
+        {"k": "Power", "v": "A"},
+        {"k": "Speed", "v": "A"},
+        {"k": "Technique", "v": "B"},
+        {"k": "Intelligence", "v": "A"},
+        {"k": "Stamina", "v": "A+"},
+        {"k": "Cooperativeness", "v": "C"}
+      ]}
+    ]
+  },
+  "plot": [
+    {"id": "background", "title": "Background", "stub": "This article is a stub. The full plot summary will be added soon.", "paras": [
+      "Ren was created in a laboratory by Eden Foundry, a secret program that ran illegal military experiments, as part of an effort to engineer super soldiers through direct genetic manipulation of a human zygote. The project was carried out mainly in Japan, in international collaboration."
+    ], "children": [
+      {"id": "legal-status", "title": "Legal status", "spoiler": {"title": "Spoilers Ahead!", "text": "Ren has a name and Japanese citizenship, registered by Eden Foundry. Because of that, the government cannot simply classify her as an experiment or as a person without rights, and cannot confine her. She is also a minor, which adds further legal protection. This is part of why she ends up at Fairhaven Institute: other options would likely have led to an international legal problem."}},
+      {"id": "predecessors", "title": "Predecessors", "spoiler": {"title": "Spoilers Ahead!", "text": "Before Ren, Eden Foundry created two other super soldiers: Adam, the first male, and Eve, the first female. Eve rebelled and escaped, renamed herself Lilith and gained political influence, while Adam stayed at Eden Foundry. Because of this precedent, Ren was raised more warmly, with more bonds and care, to avoid a similar outcome. Her bubble power was given partly to win her loyalty. It is ironic that Ren also escapes in the end, although for different reasons."}}
+    ]}
+  ],
+  "relationships": [
+    {"id": "rel-family", "title": "Family", "children": [
+      {"id": "kamiya-gen", "name": "Kamiya Gen", "kanji": "神谷 源", "paras": ["Kamiya Gen is Ren's adoptive father. He is registered as her legal father and was formerly her legal guardian, before Fairhaven Institute."]},
+      {"id": "eden-scientists", "name": "Eden Foundry scientists", "paras": ["The scientists who created Ren. She is no longer with them."]},
+      {"id": "unknown-family", "name": "Biological family", "paras": ["Ren was made from real human gametes, but the identities of her biological parents are unknown. She may have biological siblings."]}
+    ]},
+    {"id": "rel-friends", "title": "Friends", "children": [
+      {"id": "suzuki-rin", "name": "Suzuki Rin", "paras": ["Suzuki Rin is the male protagonist of the series. He was born without powers."]}
+    ]},
+    {"id": "rel-enemies", "title": "Enemies", "children": [
+      {"id": "adam", "name": "Adam", "paras": ["Adam is the first male super soldier created through genetic manipulation of a human zygote. He is S-rank, and leads an elite PMC squad that works for Takara Shin, driving the antagonism in this part of the story."]},
+      {"id": "leon-richer", "name": "Leon Richer", "stub": "This character's details will be added soon.", "paras": ["Leon Richer is an antagonist."]},
+      {"id": "takara-shin", "name": "Takara Shin", "paras": ["Takara Shin is an affiliate with political and military influence and the main antagonist of the first season."]}
+    ]}
+  ],
+  "gallery": {
+    "tabs": [
+      {"id": "anime", "label": "Anime", "items": [
+        {"src": "assets/img/ren-fairhaven-anime.jpg", "caption": "Ren in her Fairhaven Institute uniform", "light": true}
+      ]},
+      {"id": "manga", "label": "Manga", "items": [
+        {"src": "assets/img/ren-fairhaven-manga.jpg", "caption": "Ren in her Fairhaven Institute uniform", "light": true}
+      ]}
+    ]
+  }
+}
