@@ -427,49 +427,19 @@
     {
       "id": "prologue",
       "title": "Prologue: Eden",
-      "paras": [],
-      "children": [
-        {
-          "id": "early-life",
-          "title": "Early life at Eden Foundry",
-          "paras": [
-            "Ren was created at Eden Foundry through bioengineering to be a super soldier. The program raised her as a child. The staff valued her for her purpose, and some scientists grew fond of her. When her creators saw how much she liked bubbles, they gave her the power to create them for a birthday.",
-            "Takara Shin, an affiliate with political and military influence, took an interest in her. He had no part in her upbringing. He tried to use his power on her, and she found it invasive."
-          ]
-        },
-        {
-          "id": "meeting-rin",
-          "title": "Meeting Rin",
-          "spoiler": {
-            "title": "Spoilers Ahead!",
-            "text": "Suzuki Rin, a boy born without powers into a family of heroes, went camping to train. He got lost and ended up at an Eden Foundry base. They became secret friends. At the time, Eden Foundry was developing a super-soldier serum that Shin wanted for himself."
-          }
-        },
-        {
-          "id": "serum-chase",
-          "title": "The serum and the chase",
-          "spoiler": {
-            "title": "Spoilers Ahead!",
-            "text": "Shin coerced the program and tried to capture Rin. A chase followed, and a security system left Rin badly wounded. Ren saw his determination and gave him a dose of the serum to help him reach his dream."
-          }
-        },
-        {
-          "id": "escape",
-          "title": "The escape",
-          "spoiler": {
-            "title": "Spoilers Ahead!",
-            "text": "Ren assimilated Rin to protect him and kept him stable with her life-support abilities while she looked for medical help. Both escaped."
-          }
-        },
-        {
-          "id": "custody",
-          "title": "Custody",
-          "spoiler": {
-            "title": "Spoilers Ahead!",
-            "text": "Alerts drew the attention of heroes and national security, who took the two into custody. Because they were minors, they were protected, then transferred to Fairhaven Institute, a maximum-security school that trains elite heroes and keeps them under watch. Shin wanted Rin's blood to obtain the serum and saw him as a threat to eliminate. He wanted Ren alive and recovered."
-          }
-        }
-      ]
+      "paras": [
+        "Ren was created at Eden Foundry through bioengineering to be a super soldier. The program raised her as a child. The staff valued her for her purpose, and some scientists grew fond of her. When her creators saw how much she liked bubbles, they gave her the power to create them for a birthday.",
+        "Takara Shin, an affiliate with political and military influence, took an interest in her. He had no part in her upbringing. He tried to use his power on her, and she found it invasive."
+      ],
+      "spoiler": {
+        "title": "Spoilers Ahead!",
+        "text": [
+          "Suzuki Rin, a boy born without powers into a family of heroes, went camping to train. He got lost and ended up at an Eden Foundry base. They became secret friends. At the time, Eden Foundry was developing a super-soldier serum that Shin wanted for himself.",
+          "Shin coerced the program and tried to capture Rin. A chase followed, and a security system left Rin badly wounded. Ren saw his determination and gave him a dose of the serum to help him reach his dream.",
+          "Ren assimilated Rin to protect him and kept him stable with her life-support abilities while she looked for medical help. Both escaped.",
+          "Alerts drew the attention of heroes and national security, who took the two into custody. Because they were minors, they were protected, then transferred to Fairhaven Institute, a maximum-security school that trains elite heroes and keeps them under watch. Shin wanted Rin's blood to obtain the serum and saw him as a threat to eliminate. He wanted Ren alive and recovered."
+        ]
+      }
     },
     {
       "id": "background",

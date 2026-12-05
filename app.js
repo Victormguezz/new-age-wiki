@@ -38,7 +38,7 @@ function expandBlock(sp) {
   const id = nextId('exp');
   return `<div class="wk-expand" data-open="false"><div class="wk-expand-head"><strong>${esc(sp.title)}</strong>` +
     `<button type="button" data-expand="${id}" aria-expanded="false" aria-controls="${id}">[Expand]</button></div>` +
-    `<div class="wk-expand-body" id="${id}" hidden><p>${md(sp.text)}</p></div></div>`;
+    `<div class="wk-expand-body" id="${id}" hidden>${[].concat(sp.text).map(t => `<p>${md(t)}</p>`).join('')}</div></div>`;
 }
 
 function section(s, depth = 2) {
@@ -205,7 +205,7 @@ function searchIndex() {
   const d = state.data, out = [];
   const add = (tab, s) => {
     const title = s.title || s.name;
-    const text = [(s.paras || []).join(' '), (s.list || []).join(' '), s.stub || '', s.spoiler ? s.spoiler.text : ''].join(' ');
+    const text = [(s.paras || []).join(' '), (s.list || []).join(' '), s.stub || '', s.spoiler ? [].concat(s.spoiler.text).join(' ') : ''].join(' ');
     out.push({tab, id: s.id, title, text: plain(text)});
     (s.children || []).forEach(c => add(tab, c));
   };
