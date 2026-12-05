@@ -179,9 +179,12 @@
             ]
           },
           {
-            "k": "Friends",
+            "k": "Friends/Allies",
             "list": [
-              "@suzuki-rin Suzuki Rin"
+              "@suzuki-rin Suzuki Rin",
+              "@kazama-lilith Kazama Lilith",
+              "@akira Akira",
+              "@kenji-akashi Kenji Akashi"
             ]
           },
           {
@@ -522,7 +525,7 @@
     },
     {
       "id": "rel-friends",
-      "title": "Friends",
+      "title": "Friends/Allies",
       "children": [
         {
           "id": "suzuki-rin",
@@ -530,6 +533,24 @@
           "paras": [
             "Suzuki Rin is the male protagonist of the series. He was born without powers."
           ]
+        },
+        {
+          "id": "kazama-lilith",
+          "name": "Kazama Lilith",
+          "stub": "This character's details will be added soon.",
+          "paras": []
+        },
+        {
+          "id": "akira",
+          "name": "Akira",
+          "stub": "This character's details will be added soon.",
+          "paras": []
+        },
+        {
+          "id": "kenji-akashi",
+          "name": "Kenji Akashi",
+          "stub": "This character's details will be added soon.",
+          "paras": []
         }
       ]
     },
