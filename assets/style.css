@@ -156,3 +156,11 @@ a{color:var(--link)}
 .wk-exp-main{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem}
 .wk-exprow .wk-restlist{margin:.2rem 0 0;padding-left:0;list-style:none}
 .wk-exprow .wk-link{flex:none;text-decoration:underline}
+
+.wk-roster{border-collapse:collapse;width:100%;font-size:.92rem}
+.wk-roster th,.wk-roster td{border:1px solid var(--line);padding:.45rem .7rem;text-align:left}
+.wk-roster th{background:var(--card2);font-weight:700}
+.wk-roster td:first-child,.wk-roster th:first-child{width:3rem;text-align:center}
+.wk-roster td:last-child,.wk-roster th:last-child{width:5rem;text-align:center}
+.wk-roster tr.wk-flash td{background:var(--card2);outline:1px solid var(--accent)}
+.wk-roster .wk-kanji{white-space:nowrap}

@@ -184,7 +184,19 @@
               "@suzuki-rin Suzuki Rin",
               "@kazama-lilith Kazama Lilith",
               "@akira Akira Akashi",
-              "@kenji-akashi Kenji Akashi"
+              "@kenji-akashi Kenji Akashi",
+              "@row-arai-kotone Arai Kotone",
+              "@row-ishida-soma Ishida Sōma",
+              "@row-kisaragi-yui Kisaragi Yui",
+              "@row-kurosawa-hiroto Kurosawa Hiroto",
+              "@row-sakamoto-ryunosuke Sakamoto Ryūnosuke",
+              "@row-tsukishiro-mio Tsukishiro Mio",
+              "@row-hayashi-koki Hayashi Kōki",
+              "@row-fujimori-nanami Fujimori Nanami",
+              "@row-mizuki-haruka Mizuki Haruka",
+              "@row-minase-itsuki Minase Itsuki",
+              "@row-elena-hartmann Elena Hartmann",
+              "@row-daniel-whitmore Daniel Whitmore"
             ]
           },
           {
@@ -570,6 +582,116 @@
           ]
         }
       ]
+    },
+    {
+      "id": "rel-class",
+      "title": "Ren's class",
+      "paras": [
+        "The students of Ren's class: seven boys and seven girls."
+      ],
+      "table": {
+        "columns": [
+          "#",
+          "Name",
+          "Gender"
+        ],
+        "rows": [
+          {
+            "n": 1,
+            "name": "Arai Kotone",
+            "g": "F",
+            "kanji": "荒井 琴音",
+            "id": "row-arai-kotone"
+          },
+          {
+            "n": 2,
+            "name": "Ishida Sōma",
+            "g": "M",
+            "kanji": "石田 颯真",
+            "id": "row-ishida-soma"
+          },
+          {
+            "n": 3,
+            "name": "Kamiya Ren",
+            "g": "F",
+            "kanji": "神谷 蓮"
+          },
+          {
+            "n": 4,
+            "name": "Kisaragi Yui",
+            "g": "F",
+            "kanji": "如月 結衣",
+            "id": "row-kisaragi-yui"
+          },
+          {
+            "n": 5,
+            "name": "Kurosawa Hiroto",
+            "g": "M",
+            "kanji": "黒澤 大翔",
+            "id": "row-kurosawa-hiroto"
+          },
+          {
+            "n": 6,
+            "name": "Sakamoto Ryūnosuke",
+            "g": "M",
+            "kanji": "坂本 龍之介",
+            "id": "row-sakamoto-ryunosuke"
+          },
+          {
+            "n": 7,
+            "name": "Suzuki Rin",
+            "g": "M",
+            "link": "suzuki-rin"
+          },
+          {
+            "n": 8,
+            "name": "Tsukishiro Mio",
+            "g": "F",
+            "kanji": "月城 澪",
+            "id": "row-tsukishiro-mio"
+          },
+          {
+            "n": 9,
+            "name": "Hayashi Kōki",
+            "g": "M",
+            "kanji": "林 光輝",
+            "id": "row-hayashi-koki"
+          },
+          {
+            "n": 10,
+            "name": "Fujimori Nanami",
+            "g": "F",
+            "kanji": "藤森 七海",
+            "id": "row-fujimori-nanami"
+          },
+          {
+            "n": 11,
+            "name": "Mizuki Haruka",
+            "g": "F",
+            "kanji": "水城 遥",
+            "id": "row-mizuki-haruka"
+          },
+          {
+            "n": 12,
+            "name": "Minase Itsuki",
+            "g": "M",
+            "kanji": "水無瀬 樹",
+            "id": "row-minase-itsuki"
+          },
+          {
+            "n": 13,
+            "name": "Elena Hartmann",
+            "g": "F",
+            "id": "row-elena-hartmann"
+          },
+          {
+            "n": 14,
+            "name": "Daniel Whitmore",
+            "g": "M",
+            "id": "row-daniel-whitmore"
+          }
+        ]
+      }
     },
     {
       "id": "rel-enemies",

@@ -49,12 +49,24 @@ function section(s, depth = 2) {
     (s.paras || []).map(p => `<p>${md(p)}</p>`).join(''),
     s.list ? `<ul>${s.list.map(i => `<li>${md(i)}</li>`).join('')}</ul>` : '',
     s.stats ? statsBlock() : '',
+    s.table ? rosterTable(s.table) : '',
     s.spoiler ? expandBlock(s.spoiler) : '',
     (s.children || []).map(c => section(c, depth + 1)).join('')
   ].join('');
   return `<section class="wk-sec" id="${esc(s.id)}" data-d="${depth}" data-open="true">` +
     `<h${Math.min(depth, 4)} class="wk-hw"><button type="button" class="wk-h" aria-expanded="true">${esc(title)}${kanji}<span class="chev" aria-hidden="true">▼</span></button></h${Math.min(depth, 4)}>` +
     `<div class="wk-body">${parts}</div></section>`;
+}
+
+function rosterTable(t) {
+  const cell = r => {
+    const kanji = r.kanji ? ` <span class="wk-kanji">(${esc(r.kanji)})</span>` : '';
+    const nm = r.link ? `<span role="link" tabindex="0" class="wk-link wk-person" data-person="${esc(r.link)}">${esc(r.name)}</span>` : esc(r.name);
+    return nm + kanji;
+  };
+  return `<div class="wk-tablewrap"><table class="wk-roster"><thead><tr>${t.columns.map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>` +
+    t.rows.map(r => `<tr${r.id ? ` id="${esc(r.id)}"` : ''}><td>${r.n}</td><td>${cell(r)}</td><td>${esc(r.g)}</td></tr>`).join('') +
+    `</tbody></table></div>`;
 }
 
 function statsBlock() {
@@ -175,7 +187,8 @@ function goto(id) {
     p.dataset.open = 'true';
     const b = $(':scope > .wk-hw > .wk-h', p); b && b.setAttribute('aria-expanded', 'true');
   }
-  el.scrollIntoView({behavior: 'smooth', block: 'start'});
+  el.scrollIntoView({behavior: 'smooth', block: el.tagName === 'TR' ? 'center' : 'start'});
+  if (el.tagName === 'TR') { el.classList.add('wk-flash'); setTimeout(() => el.classList.remove('wk-flash'), 1800); }
 }
 
 let io;
@@ -205,7 +218,7 @@ function searchIndex() {
   const d = state.data, out = [];
   const add = (tab, s) => {
     const title = s.title || s.name;
-    const text = [(s.paras || []).join(' '), (s.list || []).join(' '), s.stub || '', s.spoiler ? [].concat(s.spoiler.text).join(' ') : ''].join(' ');
+    const text = [(s.paras || []).join(' '), (s.list || []).join(' '), s.stub || '', s.spoiler ? [].concat(s.spoiler.text).join(' ') : '', s.table ? s.table.rows.map(r => r.name + ' ' + (r.kanji || '')).join(' ') : ''].join(' ');
     out.push({tab, id: s.id, title, text: plain(text)});
     (s.children || []).forEach(c => add(tab, c));
   };
