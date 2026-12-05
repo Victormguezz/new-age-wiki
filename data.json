@@ -409,9 +409,10 @@
   "stats": {
     "tabs": [
       {
-        "id": "s1",
-        "label": "Season 1",
-        "scale": "E – S",
+        "id": "baseline",
+        "label": "Baseline",
+        "note": "Season 1",
+        "scale": "E – S, with + and − modifiers",
         "cells": [
           {
             "k": "Power",
@@ -432,6 +433,38 @@
           {
             "k": "Stamina",
             "v": "A+"
+          },
+          {
+            "k": "Cooperativeness",
+            "v": "C"
+          }
+        ]
+      },
+      {
+        "id": "surge",
+        "label": "Genesis Surge",
+        "note": "Season 1",
+        "scale": "E – S, with + and − modifiers",
+        "cells": [
+          {
+            "k": "Power",
+            "v": "S-"
+          },
+          {
+            "k": "Speed",
+            "v": "A+"
+          },
+          {
+            "k": "Technique",
+            "v": "B"
+          },
+          {
+            "k": "Intelligence",
+            "v": "A"
+          },
+          {
+            "k": "Stamina",
+            "v": "A-"
           },
           {
             "k": "Cooperativeness",

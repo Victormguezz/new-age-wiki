@@ -62,7 +62,7 @@ function statsBlock() {
   const tabs = st.tabs.length > 1
     ? `<div class="wk-minitabs" role="tablist">${st.tabs.map((t, i) => `<button type="button" class="wk-mtab" role="tab" aria-selected="${i === state.statTab}" data-stat="${i}">${esc(t.label)}</button>`).join('')}</div>`
     : '';
-  return `<div class="wk-statswrap" data-stats>${tabs}<div class="wk-tablewrap"><table class="wk-stats"><thead><tr>${tab.cells.map(c => `<th scope="col">${esc(c.k)}</th>`).join('')}</tr></thead><tbody><tr>${tab.cells.map(c => `<td>${esc(c.v)}</td>`).join('')}</tr></tbody></table></div><p class="wk-scale">${esc(st.tabs.length === 1 ? tab.label + ' · ' : '')}Scale: ${esc(tab.scale)}</p></div>`;
+  return `<div class="wk-statswrap" data-stats>${tabs}<div class="wk-tablewrap"><table class="wk-stats"><thead><tr>${tab.cells.map(c => `<th scope="col">${esc(c.k)}</th>`).join('')}</tr></thead><tbody><tr>${tab.cells.map(c => `<td>${esc(c.v)}</td>`).join('')}</tr></tbody></table></div><p class="wk-scale">${tab.note ? esc(tab.note) + ' · ' : ''}Scale: ${esc(tab.scale)}</p></div>`;
 }
 
 // ---------- infobox ----------
