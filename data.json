@@ -270,56 +270,37 @@
           "id": "assimilation",
           "title": "Assimilation",
           "paras": [
-            "Ren can temporarily and reversibly absorb living humans into her body."
+            "Assimilation is the most unusual of Ren's powers. It lets her temporarily absorb living humans into her body and release them again later. The effect is fully reversible. It is used to contain, capture and rescue people."
           ],
           "children": [
             {
               "id": "assimilation-process",
               "title": "Process",
               "paras": [
-                "She needs direct body-to-body contact for a couple of seconds. The target can react and try to stop her. The person disappears and is reorganized inside her. She stores their exact biology so she can restore them cleanly. They stay unconscious, and she cannot read their memories."
+                "To begin, Ren must hold the target in direct body-to-body contact for a couple of seconds. The target can react during that time and try to stop her. Once the process completes, the person disappears and is reorganized inside her body. She stores their exact biology so she can restore them cleanly when she releases them. The person stays unconscious the whole time, and Ren cannot read their memories."
               ]
             },
             {
               "id": "assimilation-objects",
-              "title": "Objects",
+              "title": "Objects and interruption",
               "paras": [
-                "It works properly only on humans. A lone object would be damaged and lose its information, then broken down at the molecular level and expelled. Objects the target carries, such as equipment, are rejected. They change state as if they were about to be absorbed, but they are not. They end up rearranged around her. She can keep a person's clothing and equipment safe, for example for an ally or a civilian."
+                "Assimilation works properly only on living humans. A lone object cannot be taken in. Her body rejects it as a defense mechanism, so it is damaged, loses its information, and is broken down at the molecular level before being expelled. Objects a target carries, such as clothing and equipment, are rejected as well. They change state as if they were about to be absorbed, but they are not, and they end up rearranged around her. This lets her keep an ally's or a civilian's belongings intact.",
+                "If Ren breaks contact before the process finishes, the person is repositioned in the space around her. They are structurally unchanged. This can give the target a chance to escape. Ren can also use the same effect to reposition and strip a target's equipment, which disarms them."
               ]
             },
             {
-              "id": "assimilation-interrupted",
-              "title": "Interrupted assimilation",
+              "id": "assimilation-limits",
+              "title": "Limits",
               "paras": [
-                "If she breaks contact before the process finishes, the person is repositioned in the space around her, structurally unchanged. This can let them escape. She can also use it to reposition and strip their equipment, which disarms them."
-              ]
-            },
-            {
-              "id": "assimilation-capacity",
-              "title": "Capacity",
-              "paras": [
-                "She can hold 2 or 3 people safely, and up to 5 or 6 at most. A person with a complex body lowers that limit. Holding such a person lasts about an hour at most and leaves her exhausted."
-              ]
-            },
-            {
-              "id": "assimilation-mass",
-              "title": "Mass",
-              "paras": [
-                "Each assimilated person adds mass. She becomes heavier and can become slower. Her morphology helps her adapt, but it remains a factor."
-              ]
-            },
-            {
-              "id": "assimilation-damage",
-              "title": "Shared damage",
-              "paras": [
-                "If Ren is hit, the person inside is hit too. They are usually less resistant, so they suffer more."
+                "Ren can safely hold two or three people. Five or six is her maximum. A person with a complex body lowers that number. Holding such a person lasts about an hour at most and leaves her exhausted. Each person adds mass, so she becomes heavier and can become slower. Her morphological manipulation helps her adapt, but the weight remains a factor.",
+                "Damage is shared. If Ren is hit, the person inside is hit too. They are usually less resistant than she is, so they suffer more."
               ]
             },
             {
               "id": "assimilation-uses",
               "title": "Uses",
               "paras": [
-                "Containment, capture, neutralization, rescue and medical stabilization."
+                "Assimilation is used for containment, capture, neutralization, rescue and medical stabilization. Combined with Life Support, it lets Ren keep a seriously injured person stable inside her until medical care arrives."
               ]
             }
           ]
