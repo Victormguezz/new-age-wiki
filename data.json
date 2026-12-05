@@ -187,7 +187,7 @@
           {
             "k": "Enemies",
             "list": [
-              "@adam Adam",
+              "@adam Tsuchiya Adam",
               "@leon-richer Leon Richer",
               "@takara-shin Takara Shin"
             ]
@@ -539,9 +539,9 @@
       "children": [
         {
           "id": "adam",
-          "name": "Adam",
+          "name": "Tsuchiya Adam",
           "paras": [
-            "Adam is the first male super soldier created through genetic manipulation of a human zygote. He is S-rank, and leads an elite PMC squad that works for Takara Shin, driving the antagonism in this part of the story."
+            "Tsuchiya Adam is the first male super soldier created through genetic manipulation of a human zygote. He is S-rank, and leads an elite PMC squad that works for Takara Shin, driving the antagonism in this part of the story."
           ]
         },
         {
