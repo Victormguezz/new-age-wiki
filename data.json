@@ -136,7 +136,7 @@
             "k": "Abilities",
             "list": [
               "Genesis Complex",
-              "Enhanced Physiology",
+              "Super Strength",
               "Morphological Manipulation",
               "Bubble Generation",
               "Assimilation",
@@ -238,10 +238,10 @@
       ],
       "children": [
         {
-          "id": "enhanced-physiology",
-          "title": "Enhanced Physiology",
+          "id": "super-strength",
+          "title": "Super Strength",
           "paras": [
-            "Ren is a super soldier. Her body was engineered to be stronger and tougher than a normal human's. Her strength and speed are A-rank, and her stamina is exceptional. She is agile and highly resistant. Her body is still developing at 15, so she has not reached her full potential."
+            "Ren has superhuman strength. It is not massive, but it is very high (A-rank). Her body was engineered to be stronger and tougher than a normal human's."
           ]
         },
         {
@@ -342,6 +342,7 @@
       "id": "skills",
       "title": "Skills",
       "list": [
+        "**Physical attributes:** Her speed is A-rank and her stamina is exceptional. She is agile and highly resistant. Her body is still developing at 15, so she has not reached her full potential.",
         "**Intelligence:** Ren has a quick, curious mind. She builds strategies around her bubbles.",
         "**Technique:** She is trained and not a novice, but she is not a master of combat. Her genetic potential is high, and she recovers well from setbacks. She does not yet make the most of her physical abilities. Opponents with A-rank or S-rank technique can exploit that.",
         "**Combat experience:** She has little experience in real conflicts."
