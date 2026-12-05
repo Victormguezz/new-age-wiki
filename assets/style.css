@@ -152,3 +152,7 @@ a{color:var(--link)}
   .wk-sitename{font-size:.92rem}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.wk-exp-main{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem}
+.wk-exprow .wk-restlist{margin:.2rem 0 0;padding-left:0;list-style:none}
+.wk-exprow .wk-link{flex:none;text-decoration:underline}

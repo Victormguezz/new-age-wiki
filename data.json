@@ -40,7 +40,7 @@
       {"title": "Characteristics", "open": true, "rows": [
         {"k": "Species", "v": "Super soldier (bioengineered human)"},
         {"k": "Gender", "v": "Female"},
-        {"k": "Age", "v": "15 (14 at debut)", "versionField": "age"},
+        {"k": "Age", "v": "15 *(current)*", "more": ["14 *(Debut)*"]},
         {"k": "Height", "v": "159 cm (5'2½\")"},
         {"k": "Hair Color", "v": "Pale cyan"},
         {"k": "Eye Color", "v": "Cyan"},

@@ -75,6 +75,9 @@ function infoValue(row) {
     const v = currentVersion(), o = v && v.overrides && v.overrides[row.versionField];
     if (o) return `<span>${md(o)}</span>`;
   }
+  if (row.more) {
+    return `<div class="wk-exprow"><div class="wk-exp-main"><span>${md(row.v)}</span><button type="button" class="wk-link" data-rowtoggle aria-expanded="false">[Show]</button></div><ul class="wk-restlist" hidden>${row.more.map(i => `<li>${md(i)}</li>`).join('')}</ul></div>`;
+  }
   if (row.list) {
     const items = row.list.map(i => {
       const m = /^@(\S+)\s+(.*)$/.exec(i);
@@ -277,6 +280,8 @@ document.addEventListener('click', e => {
   const mr = t.closest('[data-more]');
   if (mr) { const l = mr.previousElementSibling, o = l.hidden; l.hidden = !o; mr.textContent = o ? 'Show less' : 'Show more'; mr.setAttribute('aria-expanded', String(o)); return; }
 
+  const rt = t.closest('[data-rowtoggle]');
+  if (rt) { const l = rt.closest('.wk-exprow').querySelector('.wk-restlist'), o = l.hidden; l.hidden = !o; rt.textContent = o ? '[Hide]' : '[Show]'; rt.setAttribute('aria-expanded', String(o)); return; }
   const pt = t.closest('[data-portrait]'); if (pt) { state.portrait = pt.dataset.portrait; store.set('portrait', state.portrait); return refreshInfobox(); }
   const vr = t.closest('[data-version]'); if (vr) { state.version = vr.dataset.version; store.set('version', state.version); return refreshInfobox(); }
   const gtab = t.closest('[data-gtab]'); if (gtab) { state.galleryTab = gtab.dataset.gtab; return render(); }
