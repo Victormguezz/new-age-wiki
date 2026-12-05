@@ -691,7 +691,115 @@
             "id": "row-daniel-whitmore"
           }
         ]
-      }
+      },
+      "children": [
+        {
+          "id": "class-address",
+          "title": "How they address each other",
+          "stub": "Pictures and nicknames will be added soon.",
+          "address": {
+            "columns": [
+              "Picture",
+              "Name",
+              "What they call Ren",
+              "What Ren calls them"
+            ],
+            "rows": [
+              {
+                "name": "Arai Kotone",
+                "link": "row-arai-kotone",
+                "img": "",
+                "callRen": "",
+                "renCalls": ""
+              },
+              {
+                "name": "Ishida Sōma",
+                "link": "row-ishida-soma",
+                "img": "",
+                "callRen": "",
+                "renCalls": ""
+              },
+              {
+                "name": "Kisaragi Yui",
+                "link": "row-kisaragi-yui",
+                "img": "",
+                "callRen": "",
+                "renCalls": ""
+              },
+              {
+                "name": "Kurosawa Hiroto",
+                "link": "row-kurosawa-hiroto",
+                "img": "",
+                "callRen": "",
+                "renCalls": ""
+              },
+              {
+                "name": "Sakamoto Ryūnosuke",
+                "link": "row-sakamoto-ryunosuke",
+                "img": "",
+                "callRen": "",
+                "renCalls": ""
+              },
+              {
+                "name": "Suzuki Rin",
+                "link": "suzuki-rin",
+                "img": "",
+                "callRen": "",
+                "renCalls": ""
+              },
+              {
+                "name": "Tsukishiro Mio",
+                "link": "row-tsukishiro-mio",
+                "img": "",
+                "callRen": "",
+                "renCalls": ""
+              },
+              {
+                "name": "Hayashi Kōki",
+                "link": "row-hayashi-koki",
+                "img": "",
+                "callRen": "",
+                "renCalls": ""
+              },
+              {
+                "name": "Fujimori Nanami",
+                "link": "row-fujimori-nanami",
+                "img": "",
+                "callRen": "",
+                "renCalls": ""
+              },
+              {
+                "name": "Mizuki Haruka",
+                "link": "row-mizuki-haruka",
+                "img": "",
+                "callRen": "",
+                "renCalls": ""
+              },
+              {
+                "name": "Minase Itsuki",
+                "link": "row-minase-itsuki",
+                "img": "",
+                "callRen": "",
+                "renCalls": ""
+              },
+              {
+                "name": "Elena Hartmann",
+                "link": "row-elena-hartmann",
+                "img": "",
+                "callRen": "",
+                "renCalls": ""
+              },
+              {
+                "name": "Daniel Whitmore",
+                "link": "row-daniel-whitmore",
+                "img": "",
+                "callRen": "",
+                "renCalls": ""
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "rel-enemies",

@@ -164,3 +164,11 @@ a{color:var(--link)}
 .wk-roster td:last-child,.wk-roster th:last-child{width:5rem;text-align:center}
 .wk-roster tr.wk-flash td{background:var(--card2);outline:1px solid var(--accent)}
 .wk-roster .wk-kanji{white-space:nowrap}
+
+.wk-address th,.wk-address td{text-align:center;vertical-align:middle}
+.wk-address td:nth-child(2){text-align:left}
+.wk-address th:first-child,.wk-address td:first-child{width:4.5rem}
+.wk-address th:last-child,.wk-address td:last-child{width:auto}
+.wk-avatar{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:8px;object-fit:cover;background:var(--card2);border:1px solid var(--line);font:700 .85rem Georgia,serif;color:var(--muted);vertical-align:middle}
+img.wk-avatar{cursor:zoom-in}
+.wk-empty{color:var(--muted)}

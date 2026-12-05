@@ -50,6 +50,7 @@ function section(s, depth = 2) {
     s.list ? `<ul>${s.list.map(i => `<li>${md(i)}</li>`).join('')}</ul>` : '',
     s.stats ? statsBlock() : '',
     s.table ? rosterTable(s.table) : '',
+    s.address ? addressTable(s.address) : '',
     s.spoiler ? expandBlock(s.spoiler) : '',
     (s.children || []).map(c => section(c, depth + 1)).join('')
   ].join('');
@@ -67,6 +68,19 @@ function rosterTable(t) {
   return `<div class="wk-tablewrap"><table class="wk-roster"><thead><tr>${t.columns.map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>` +
     t.rows.map(r => `<tr${r.id ? ` id="${esc(r.id)}"` : ''}><td>${r.n}</td><td>${cell(r)}</td><td>${esc(r.g)}</td></tr>`).join('') +
     `</tbody></table></div>`;
+}
+
+function addressTable(t) {
+  const initials = n => n.split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
+  const dash = '<span class="wk-empty">—</span>';
+  const row = r => {
+    const pic = r.img
+      ? `<img data-lb data-cap="${esc(r.name)}" class="wk-avatar" src="${esc(r.img)}" alt="${esc(r.name)}" loading="lazy">`
+      : `<span class="wk-avatar ph" aria-hidden="true">${esc(initials(r.name))}</span>`;
+    const nm = r.link ? `<span role="link" tabindex="0" class="wk-link wk-person" data-person="${esc(r.link)}">${esc(r.name)}</span>` : esc(r.name);
+    return `<tr><td>${pic}</td><td>${nm}</td><td>${r.callRen ? esc(r.callRen) : dash}</td><td>${r.renCalls ? esc(r.renCalls) : dash}</td></tr>`;
+  };
+  return `<div class="wk-tablewrap"><table class="wk-roster wk-address"><thead><tr>${t.columns.map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(row).join('')}</tbody></table></div>`;
 }
 
 function statsBlock() {
@@ -218,7 +232,7 @@ function searchIndex() {
   const d = state.data, out = [];
   const add = (tab, s) => {
     const title = s.title || s.name;
-    const text = [(s.paras || []).join(' '), (s.list || []).join(' '), s.stub || '', s.spoiler ? [].concat(s.spoiler.text).join(' ') : '', s.table ? s.table.rows.map(r => r.name + ' ' + (r.kanji || '')).join(' ') : ''].join(' ');
+    const text = [(s.paras || []).join(' '), (s.list || []).join(' '), s.stub || '', s.spoiler ? [].concat(s.spoiler.text).join(' ') : '', s.table ? s.table.rows.map(r => r.name + ' ' + (r.kanji || '')).join(' ') : '', s.address ? s.address.rows.map(r => r.name).join(' ') : ''].join(' ');
     out.push({tab, id: s.id, title, text: plain(text)});
     (s.children || []).forEach(c => add(tab, c));
   };
