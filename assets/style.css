@@ -90,7 +90,7 @@ a{color:var(--link)}
 .wk-h{display:flex;align-items:center;gap:.5rem;width:100%;text-align:left;border-bottom:1px solid var(--line);padding:.25rem 0;font-family:Georgia,serif;color:var(--text)}
 .wk-sec[data-d="2"]>.wk-hw>.wk-h{font-size:1.6rem}
 .wk-sec[data-d="3"]>.wk-hw>.wk-h{font-size:1.25rem;color:var(--accent);border-bottom-style:dashed}
-.wk-sec[data-d="4"]>.wk-hw>.wk-h{font-size:1.05rem;color:var(--link);border-bottom:0}
+.wk-sec[data-d="4"]>.wk-hw>.wk-h{font-size:1.05rem;color:var(--text);border-bottom:0}
 .wk-hw{margin:0}
 .wk-h .chev{margin-left:auto;font-size:.75rem;color:var(--muted);transition:transform .2s}
 .wk-sec[data-open="false"]>.wk-hw>.wk-h .chev{transform:rotate(-90deg)}
