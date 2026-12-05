@@ -567,10 +567,29 @@
       "title": "Enemies",
       "children": [
         {
+          "id": "takara-shin",
+          "name": "Takara Shin",
+          "paras": [
+            "Takara Shin is an affiliate with political and military influence and the main antagonist of the first season."
+          ]
+        }
+      ],
+      "paras": [
+        "Tsuchiya Adam and the other members of [[rel-paragon|Paragon Division]] are also her enemies."
+      ]
+    },
+    {
+      "id": "rel-paragon",
+      "title": "Paragon Division",
+      "paras": [
+        "Paragon Division is an elite, exclusive private military group built to operate at S-tier on difficult operations. It is led by Tsuchiya Adam and works for Takara Shin. Its members come from Asia and Europe. The group has ties to Eden Foundry, politicians and corporations."
+      ],
+      "children": [
+        {
           "id": "adam",
           "name": "Tsuchiya Adam",
           "paras": [
-            "Tsuchiya Adam is the first male super soldier created through genetic manipulation of a human zygote. He is S-rank, and leads Paragon, an elite PMC squad that works for Takara Shin, driving the antagonism in this part of the story."
+            "Tsuchiya Adam is the first male super soldier created through genetic manipulation of a human zygote. He is S-rank, and leads Paragon Division, an elite PMC squad that works for Takara Shin, driving the antagonism in this part of the story."
           ]
         },
         {
@@ -578,14 +597,7 @@
           "name": "Leon Richer",
           "stub": "This character's details will be added soon.",
           "paras": [
-            "Leon Richer is an antagonist."
-          ]
-        },
-        {
-          "id": "takara-shin",
-          "name": "Takara Shin",
-          "paras": [
-            "Takara Shin is an affiliate with political and military influence and the main antagonist of the first season."
+            "Leon Richer is an antagonist. He is a member of Paragon Division."
           ]
         },
         {
@@ -593,7 +605,7 @@
           "name": "Han Jiahao",
           "stub": "This character's details will be added soon.",
           "paras": [
-            "Han Jiahao is a member of Paragon, the squad led by Tsuchiya Adam."
+            "Han Jiahao is a member of Paragon Division, the squad led by Tsuchiya Adam."
           ]
         },
         {
@@ -601,7 +613,7 @@
           "name": "Takeda Jun",
           "stub": "This character's details will be added soon.",
           "paras": [
-            "Takeda Jun is a member of Paragon, the squad led by Tsuchiya Adam."
+            "Takeda Jun is a member of Paragon Division, the squad led by Tsuchiya Adam."
           ]
         },
         {
@@ -609,7 +621,7 @@
           "name": "Dmitri Voss",
           "stub": "This character's details will be added soon.",
           "paras": [
-            "Dmitri Voss is a member of Paragon, the squad led by Tsuchiya Adam."
+            "Dmitri Voss is a member of Paragon Division, the squad led by Tsuchiya Adam."
           ]
         },
         {
@@ -617,7 +629,7 @@
           "name": "Bastian Mercer",
           "stub": "This character's details will be added soon.",
           "paras": [
-            "Bastian Mercer is a member of Paragon, the squad led by Tsuchiya Adam."
+            "Bastian Mercer is a member of Paragon Division, the squad led by Tsuchiya Adam."
           ]
         },
         {
@@ -625,7 +637,7 @@
           "name": "Aiko Sanada",
           "stub": "This character's details will be added soon.",
           "paras": [
-            "Aiko Sanada is a member of Paragon, the squad led by Tsuchiya Adam."
+            "Aiko Sanada is a member of Paragon Division, the squad led by Tsuchiya Adam."
           ]
         }
       ]
