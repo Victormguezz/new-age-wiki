@@ -136,7 +136,7 @@
             "k": "Abilities",
             "list": [
               "Genesis Complex",
-              "Super Strength",
+              "Super Soldier Physiology",
               "Morphological Manipulation",
               "Bubble Generation",
               "Assimilation",
@@ -238,10 +238,28 @@
       ],
       "children": [
         {
-          "id": "super-strength",
-          "title": "Super Strength",
+          "id": "super-soldier-physiology",
+          "title": "Super Soldier Physiology",
           "paras": [
-            "Ren has superhuman strength. It is not massive, but it is very high (A-rank). Her body was engineered to be stronger and tougher than a normal human's."
+            "Ren is a super soldier. Eden Foundry engineered her body for peak performance, far beyond a normal human's."
+          ],
+          "list": [
+            "**Strength:** Superhuman, A-rank.",
+            "**Speed and agility:** A-rank. In her baseline state, she can reach 20 to 35 km/h under suitable conditions. She is agile.",
+            "**Stamina:** Exceptional (A+). Her body is adapted to keep up a very high work rate for a long time.",
+            "**Durability:** She has massive resistance. She withstands falls and distributed damage. She can survive controlled-scale explosions, such as grenades or mines, though they leave her badly hurt.",
+            "**Senses:** Her eardrums can withstand high frequencies. She can hear through heavy gunfire without protection and keep hearing well. She is not easily blinded.",
+            "**Weakness to piercing damage:** Bullets and knives can still injure her."
+          ],
+          "children": [
+            {
+              "id": "genesis-surge",
+              "title": "Genesis Surge",
+              "kanji": "ジェネシス・サージ, Jeneshisu Sāji",
+              "paras": [
+                "Ren can temporarily raise her physical abilities above her passive baseline. In this state her speed reaches 40 to 65 km/h, and her body can emit energy to a limited degree. It is highly demanding. She cannot sustain it indefinitely, and she tires faster while it is active."
+              ]
+            }
           ]
         },
         {
@@ -342,7 +360,6 @@
       "id": "skills",
       "title": "Skills",
       "list": [
-        "**Physical attributes:** Her speed is A-rank and her stamina is exceptional. She is agile and highly resistant. Her body is still developing at 15, so she has not reached her full potential.",
         "**Intelligence:** Ren has a quick, curious mind. She builds strategies around her bubbles.",
         "**Technique:** She is trained and not a novice, but she is not a master of combat. Her genetic potential is high, and she recovers well from setbacks. She does not yet make the most of her physical abilities. Opponents with A-rank or S-rank technique can exploit that.",
         "**Combat experience:** She has little experience in real conflicts."
