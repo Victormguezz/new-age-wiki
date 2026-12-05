@@ -84,7 +84,7 @@ function infoValue(row) {
       if (m) return `<li><span role="link" tabindex="0" class="wk-link wk-person" data-person="${esc(m[1])}">${md(m[2])}</span></li>`;
       return row.link ? `<li><span role="link" tabindex="0" class="wk-link wk-goto" data-goto="${esc(row.link)}">${md(i)}</span></li>` : `<li>${md(i)}</li>`;
     });
-    const long = items.length > 4;
+    const long = items.length > 5;
     const shown = long ? items.slice(0, 3) : items;
     const rest = long ? items.slice(3) : [];
     return `<ul>${shown.join('')}</ul>` + (long ? `<ul class="wk-restlist" hidden>${rest.join('')}</ul><button type="button" class="wk-more" data-more aria-expanded="false">Show more</button>` : '');

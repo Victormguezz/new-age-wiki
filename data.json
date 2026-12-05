@@ -174,6 +174,7 @@
               "Unknown biological parents",
               "Unknown biological siblings",
               "@kamiya-gen Kamiya Gen *(adoptive father; formerly her guardian)*",
+              "@yuka-takashi Yuka Takashi *(legal guardian)*",
               "Eden Foundry scientists *(formerly)*"
             ]
           },
@@ -509,6 +510,14 @@
           "kanji": "神谷 源",
           "paras": [
             "Kamiya Gen is Ren's adoptive father. He is registered as her legal father and was formerly her legal guardian, before Fairhaven Institute."
+          ]
+        },
+        {
+          "id": "yuka-takashi",
+          "name": "Yuka Takashi",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Yuka Takashi is Ren's current legal guardian."
           ]
         },
         {
