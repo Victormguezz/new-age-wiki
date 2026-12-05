@@ -191,7 +191,12 @@
             "list": [
               "@adam Tsuchiya Adam",
               "@leon-richer Leon Richer",
-              "@takara-shin Takara Shin"
+              "@takara-shin Takara Shin",
+              "@han-jiahao Han Jiahao",
+              "@takeda-jun Takeda Jun",
+              "@dmitri-voss Dmitri Voss",
+              "@bastian-mercer Bastian Mercer",
+              "@aiko-sanada Aiko Sanada"
             ]
           }
         ]
@@ -581,6 +586,46 @@
           "name": "Takara Shin",
           "paras": [
             "Takara Shin is an affiliate with political and military influence and the main antagonist of the first season."
+          ]
+        },
+        {
+          "id": "han-jiahao",
+          "name": "Han Jiahao",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Han Jiahao is a member of Tsuchiya Adam's squad."
+          ]
+        },
+        {
+          "id": "takeda-jun",
+          "name": "Takeda Jun",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Takeda Jun is a member of Tsuchiya Adam's squad."
+          ]
+        },
+        {
+          "id": "dmitri-voss",
+          "name": "Dmitri Voss",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Dmitri Voss is a member of Tsuchiya Adam's squad."
+          ]
+        },
+        {
+          "id": "bastian-mercer",
+          "name": "Bastian Mercer",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Bastian Mercer is a member of Tsuchiya Adam's squad."
+          ]
+        },
+        {
+          "id": "aiko-sanada",
+          "name": "Aiko Sanada",
+          "stub": "This character's details will be added soon.",
+          "paras": [
+            "Aiko Sanada is a member of Tsuchiya Adam's squad."
           ]
         }
       ]
