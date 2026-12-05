@@ -183,7 +183,7 @@
             "list": [
               "@suzuki-rin Suzuki Rin",
               "@kazama-lilith Kazama Lilith",
-              "@akira Akira",
+              "@akira Akira Akashi",
               "@kenji-akashi Kenji Akashi"
             ]
           },
@@ -542,15 +542,19 @@
         },
         {
           "id": "akira",
-          "name": "Akira",
+          "name": "Akira Akashi",
           "stub": "This character's details will be added soon.",
-          "paras": []
+          "paras": [
+            "Akira Akashi is the twin of Kenji Akashi."
+          ]
         },
         {
           "id": "kenji-akashi",
           "name": "Kenji Akashi",
           "stub": "This character's details will be added soon.",
-          "paras": []
+          "paras": [
+            "Kenji Akashi is the twin of Akira Akashi."
+          ]
         }
       ]
     },
