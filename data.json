@@ -246,8 +246,19 @@
     {
       "id": "personality",
       "title": "Personality",
-      "stub": "This section is incomplete. Personality details will be added soon.",
-      "paras": []
+      "paras": [
+        "Ren is calm and relaxed by default. She is curious and takes an interest in many things. She laughs easily, and she has a slightly childlike fondness for bubbles. She is not directly aggressive.",
+        "Ren uses violence situationally, as a result of her education. She knows the rules of conflict and can take an opposing role, but she does not enjoy fighting. When a situation allows it, she first tries to talk, stay diplomatic and connect with the other person. If reasoning fails, she becomes serious. She was trained to be a competent super soldier, and she then uses violence in a practical, utilitarian way.",
+        "Eden Foundry raised Ren without cruelty, and the staff gave her many kinds of attention. She notices differences in how the scientists see her. She can tell which of them care about her, and she feels cared for by several of them. She also bonds quickly, and she can be persuasive in relationships within limits."
+      ],
+      "spoiler": {
+        "title": "Spoilers Ahead!",
+        "text": [
+          "Ren's first friendship outside Eden Foundry is with Suzuki Rin. She sees no ill intent in him. He does not treat her through the roles and hierarchy she is used to. His manner is more direct and personal. They spend time together and get to know each other, but Rin is discovered as an intruder, so the friendship cannot last in secret.",
+          "Ren also reads Takara Shin accurately. She notices that his attitude toward her mixes admiration, envy and contempt, and that he treats her as less than a person. She finds his use of his power on her invasive.",
+          "At Fairhaven Institute, the director, Yuka Takashi, takes legal custody of Ren. Ren takes it relatively well. She thinks well of the director, but she is unsure how to feel about it. Eden Foundry was her only affiliation until now, and changing legal guardian feels like changing sides. This gives her a moral shock and some inner conflict. She is also confused about what she should do with the bond she still has with Eden Foundry. She anticipates that her pursuers may try to recover her, but she is not certain of it."
+        ]
+      }
     },
     {
       "id": "abilities",
