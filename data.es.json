@@ -33,7 +33,7 @@
     "spoilerNotice": "Este artículo contiene **SPOILERS** de la historia. Léelo bajo tu propia responsabilidad.",
     "intro": [
       "**Kamiya Ren** (神谷 蓮, *Kamiya Ren*), también conocida como **Genesis** (ジェネシス, *Jeneshisu*), es la protagonista femenina de *Into the New Age of Heroes*. Es una niña creada en un laboratorio por Eden Foundry, un programa secreto que realizaba experimentos militares ilegales. Fue diseñada para ser una supersoldado.",
-      "Ren debuta a los 14 años y tiene 15 en el punto actual de la serie. Sus genes fueron modificados artificialmente mediante bioingeniería, lo que le dio un conjunto de habilidades conocido como el Complejo Génesis."
+      "Ren debuta a los 14 años y tiene 15 en el punto actual de la serie. Sus genes fueron modificados artificialmente mediante bioingeniería, lo que le dio un conjunto de habilidades conocido como Genesis Complex."
     ],
     "spoilerIntro": {
       "title": "¡Spoilers a continuación!",
@@ -135,7 +135,7 @@
           {
             "k": "Habilidades",
             "list": [
-              "Complejo Génesis",
+              "Genesis Complex",
               "Fisiología de supersoldado",
               "Generación de burbujas",
               "Asimilación",
@@ -264,7 +264,7 @@
       "id": "abilities",
       "title": "Habilidades",
       "paras": [
-        "El **Complejo Génesis** (ジェネシス・コンプレックス, *Jeneshisu Konpurekkusu*) es el nombre colectivo de todos los poderes de Ren. Eden Foundry lo creó mediante bioingeniería. El nombre hace referencia a la manera en que fue creada. Sus poderes están plenamente desarrollados, aunque su cuerpo aún está creciendo."
+        "**Genesis Complex** (ジェネシス・コンプレックス, *Jeneshisu Konpurekkusu*) es el nombre colectivo de todos los poderes de Ren. Eden Foundry lo creó mediante bioingeniería. El nombre hace referencia a la manera en que fue creada. Sus poderes están plenamente desarrollados, aunque su cuerpo aún está creciendo."
       ],
       "children": [
         {
