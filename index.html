@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kamiya Ren | Into the New Age of Heroes Wiki</title>
   <meta name="description" content="Character wiki for Kamiya Ren (Genesis) from Into the New Age of Heroes.">
-  <link rel="stylesheet" href="assets/style.css?v=9">
+  <link rel="stylesheet" href="assets/style.css?v=10">
 </head>
 <body>
   <header id="topbar" class="wk-header">
@@ -19,26 +19,30 @@
       </div>
       <div class="wk-tools">
         <div class="wk-searchbox">
-          <input id="search" type="search" placeholder="Search…" autocomplete="off" aria-label="Search the wiki">
+          <input id="search" type="search" placeholder="Search…" autocomplete="off" aria-label="Search the wiki" data-i18n-ph="Search…" data-i18n-aria="Search the wiki">
           <div id="search-results" class="wk-results" hidden></div>
         </div>
-        <button id="theme-btn" class="wk-iconbtn" aria-label="Toggle theme">☾</button>
+        <div class="wk-lang" role="group" aria-label="Language" data-i18n-aria="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+        <button id="theme-btn" class="wk-iconbtn" aria-label="Toggle theme" data-i18n-aria="Toggle theme">☾</button>
       </div>
     </div>
-    <nav id="main-menu" class="wk-menu" aria-label="Main"></nav>
+    <nav id="main-menu" class="wk-menu" aria-label="Main" data-i18n-aria="Main"></nav>
   </header>
 
   <main class="wk-page">
     <article id="article" class="wk-article" aria-live="polite">
-      <p class="wk-loading">Loading…</p>
+      <p class="wk-loading" data-i18n="Loading…">Loading…</p>
     </article>
-    <footer class="wk-footer">Fan-made wiki about an original character. All content is original.</footer>
+    <footer class="wk-footer" data-i18n="Fan-made wiki about an original character. All content is original.">Fan-made wiki about an original character. All content is original.</footer>
   </main>
 
-  <button id="toc-fab" class="wk-fab" aria-label="Contents">☰</button>
+  <button id="toc-fab" class="wk-fab" aria-label="Contents" data-i18n-aria="Contents">☰</button>
   <div id="panel" class="wk-panel" role="dialog" aria-modal="true" hidden></div>
   <div id="lightbox" class="wk-lightbox" role="dialog" aria-modal="true" hidden></div>
 
-  <script src="app.js?v=9"></script>
+  <script src="app.js?v=10"></script>
 </body>
 </html>

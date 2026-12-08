@@ -1,0 +1,922 @@
+{
+  "site": {
+    "name": "Wiki de Into the New Age of Heroes",
+    "series": "Into the New Age of Heroes",
+    "menu": [
+      {
+        "id": "overview",
+        "label": "Personajes"
+      },
+      {
+        "id": "plot",
+        "label": "Historia"
+      },
+      {
+        "id": "relationships",
+        "label": "Comunidad"
+      },
+      {
+        "id": "gallery",
+        "label": "Medios"
+      }
+    ]
+  },
+  "character": {
+    "name": "Kamiya Ren",
+    "title": "Ren Kamiya",
+    "categories": [
+      "Personajes",
+      "Mujeres",
+      "Supersoldados",
+      "Protagonistas"
+    ],
+    "spoilerNotice": "Este artículo contiene **SPOILERS** de la historia. Léelo bajo tu propia responsabilidad.",
+    "intro": [
+      "**Kamiya Ren** (神谷 蓮, *Kamiya Ren*), también conocida como **Genesis** (ジェネシス, *Jeneshisu*), es la protagonista femenina de *Into the New Age of Heroes*. Es una niña creada en un laboratorio por Eden Foundry, un programa secreto que realizaba experimentos militares ilegales. Fue diseñada para ser una supersoldado.",
+      "Ren debuta a los 14 años y tiene 15 en el punto actual de la serie. Sus genes fueron modificados artificialmente mediante bioingeniería, lo que le dio un conjunto de habilidades conocido como el Complejo Génesis."
+    ],
+    "spoilerIntro": {
+      "title": "¡Spoilers a continuación!",
+      "text": "Tras conocer a Suzuki Rin, un chico nacido sin poderes, ella le da el suero de supersoldado que desarrolló Eden Foundry, y ambos escapan. Takara Shin, un afiliado con influencia política y militar y el principal antagonista de la primera temporada, intenta entonces capturarlos. Los héroes y la seguridad nacional los toman bajo custodia y los envían al Instituto Fairhaven, una escuela de máxima seguridad para entrenar a héroes de élite."
+    },
+    "portraits": [
+      {
+        "id": "anime",
+        "label": "Anime",
+        "src": "assets/img/ren-fairhaven-anime.jpg",
+        "alt": "Ren con su uniforme del Instituto Fairhaven (anime)",
+        "light": true
+      },
+      {
+        "id": "manga",
+        "label": "Manga",
+        "src": "assets/img/ren-fairhaven-manga.jpg",
+        "alt": "Ren con su uniforme del Instituto Fairhaven (manga)",
+        "light": true
+      }
+    ],
+    "versions": [
+      {
+        "id": "debut",
+        "label": "Debut",
+        "enabled": false,
+        "overrides": {
+          "age": "14"
+        }
+      },
+      {
+        "id": "standard",
+        "label": "Estándar",
+        "enabled": true,
+        "overrides": {
+          "age": "15"
+        }
+      }
+    ],
+    "infobox": [
+      {
+        "title": "Información biográfica",
+        "open": true,
+        "rows": [
+          {
+            "k": "Nombre",
+            "v": "Kamiya Ren"
+          },
+          {
+            "k": "Nombre en kanji",
+            "v": "神谷 蓮"
+          },
+          {
+            "k": "Nombre en rōmaji",
+            "v": "Kamiya Ren",
+            "italic": true
+          },
+          {
+            "k": "Alias",
+            "v": "Genesis (ジェネシス, *Jeneshisu*)"
+          }
+        ]
+      },
+      {
+        "title": "Características",
+        "open": true,
+        "rows": [
+          {
+            "k": "Especie",
+            "v": "Supersoldado (humana bioingeniada)"
+          },
+          {
+            "k": "Género",
+            "v": "Femenino"
+          },
+          {
+            "k": "Edad",
+            "v": "15 *(actual)*",
+            "more": [
+              "14 *(Debut)*"
+            ]
+          },
+          {
+            "k": "Altura",
+            "v": "159 cm (5'2½\")"
+          },
+          {
+            "k": "Color de cabello",
+            "v": "Cian pálido"
+          },
+          {
+            "k": "Color de ojos",
+            "v": "Cian"
+          },
+          {
+            "k": "Ciudadanía",
+            "v": "Japonesa"
+          },
+          {
+            "k": "Habilidades",
+            "list": [
+              "Complejo Génesis",
+              "Fisiología de supersoldado",
+              "Generación de burbujas",
+              "Asimilación",
+              "Soporte vital"
+            ],
+            "link": "abilities"
+          }
+        ]
+      },
+      {
+        "title": "Estatus profesional",
+        "open": true,
+        "rows": [
+          {
+            "k": "Ocupación",
+            "list": [
+              "Estudiante"
+            ]
+          },
+          {
+            "k": "Afiliación",
+            "list": [
+              "Instituto Fairhaven",
+              "Eden Foundry *(anteriormente)*"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Relaciones",
+        "open": true,
+        "rows": [
+          {
+            "k": "Familia",
+            "list": [
+              "Padres biológicos desconocidos",
+              "Hermanos biológicos desconocidos",
+              "@kamiya-gen Kamiya Gen *(padre adoptivo; anteriormente su tutor)*",
+              "@yuka-takashi Yuka Takashi *(tutora legal)*",
+              "Científicos de Eden Foundry *(anteriormente)*"
+            ]
+          },
+          {
+            "k": "Amigos/Aliados",
+            "list": [
+              "@suzuki-rin Suzuki Rin",
+              "@kazama-lilith Kazama Lilith",
+              "@akira Akira Akashi",
+              "@kenji-akashi Kenji Akashi",
+              "@arai-kotone Arai Kotone",
+              "@ishida-soma Ishida Sōma",
+              "@kisaragi-yui Kisaragi Yui",
+              "@kurosawa-hiroto Kurosawa Hiroto",
+              "@sakamoto-ryunosuke Sakamoto Ryūnosuke",
+              "@tsukishiro-mio Tsukishiro Mio",
+              "@hayashi-koki Hayashi Kōki",
+              "@fujimori-nanami Fujimori Nanami",
+              "@mizuki-haruka Mizuki Haruka",
+              "@minase-itsuki Minase Itsuki",
+              "@elena-hartmann Elena Hartmann",
+              "@daniel-whitmore Daniel Whitmore"
+            ]
+          },
+          {
+            "k": "Enemigos",
+            "list": [
+              "@adam Tsuchiya Adam",
+              "@leon-richer Leon Richer",
+              "@takara-shin Takara Shin",
+              "@han-jiahao Han Jiahao",
+              "@takeda-jun Takeda Jun",
+              "@dmitri-voss Dmitri Voss",
+              "@bastian-mercer Bastian Mercer",
+              "@aiko-sanada Aiko Sanada"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "appearance",
+      "title": "Apariencia",
+      "paras": [
+        "Ren es una chica de complexión delgada y musculosa, con brazos, hombros y piernas definidos. Mide 159 cm (5'2½\"). Su cuerpo fue diseñado para ser fuerte, y el entrenamiento lo ha desarrollado aún más.",
+        "Tiene el cabello corto, revuelto y de puntas, en un tono cian pálido, con flequillo desigual. Sus ojos son grandes y cian. Su piel es naturalmente clara, y la piel expuesta está ligeramente bronceada.",
+        "Es expresiva. A menudo muestra una sonrisa suave o una sonrisa alegre. Cuando se concentra, parece pensativa o decidida, y cuando está agotada, se ve cansada. Se mantiene con seguridad, a veces con las manos en la cintura o los brazos cruzados."
+      ],
+      "children": [
+        {
+          "id": "appearance-debut",
+          "title": "Debut",
+          "paras": [
+            "Durante su huida, viste ropa deportiva con una bata de laboratorio blanca sin abotonar encima. La ropa consiste en un top deportivo negro, shorts oscuros y zapatillas blancas y grises. Para entrenar, se venda las manos y lleva muñequeras."
+          ]
+        },
+        {
+          "id": "appearance-fairhaven",
+          "title": "Instituto Fairhaven",
+          "paras": [
+            "Lleva el uniforme escolar. Es un blazer azul marino con ribete blanco sobre un chaleco gris oscuro y una camisa blanca. Lleva una corbata oscura, una falda plisada gris, calcetas negras largas y mocasines marrones. Lleva un bolso azul marino al hombro.",
+            "Durante la asimilación, moldea su cuerpo para mantener su ropa protegida. Véase [[abilities|Asimilación]]."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personality",
+      "title": "Personalidad",
+      "paras": [
+        "Ren es tranquila y relajada por defecto. Es curiosa y se interesa por muchas cosas. Se ríe con facilidad y tiene un cariño algo infantil por las burbujas. No es directamente agresiva.",
+        "Ren usa la violencia de forma circunstancial, como resultado de su educación. Conoce las reglas del conflicto y puede asumir un papel opuesto, pero no disfruta peleando. Cuando la situación lo permite, primero intenta hablar, mantenerse diplomática y conectar con la otra persona. Si razonar falla, se pone seria. Fue entrenada para ser una supersoldado competente y entonces usa la violencia de manera práctica y utilitaria.",
+        "Eden Foundry crió a Ren sin crueldad, y el personal le dio muchos tipos de atención. Ella percibe las diferencias en cómo la ven los científicos. Sabe cuáles de ellos se preocupan por ella y se siente cuidada por varios. También se vincula con rapidez y puede ser persuasiva en sus relaciones dentro de ciertos límites."
+      ],
+      "spoiler": {
+        "title": "¡Spoilers a continuación!",
+        "text": [
+          "La primera amistad de Ren fuera de Eden Foundry es con Suzuki Rin. No ve malas intenciones en él. Él no la trata a través de los roles y la jerarquía a los que ella está acostumbrada. Su trato es más directo y personal. Pasan tiempo juntos y se conocen, pero Rin es descubierto como intruso, así que la amistad no puede durar en secreto.",
+          "Ren también interpreta con precisión a Takara Shin. Nota que su actitud hacia ella mezcla admiración, envidia y desprecio, y que la trata como a menos que una persona. Le resulta invasivo que use su poder sobre ella.",
+          "En el Instituto Fairhaven, la directora, Yuka Takashi, asume la custodia legal de Ren. Ren lo lleva relativamente bien. Piensa bien de la directora, pero no sabe cómo sentirse al respecto. Eden Foundry era su única afiliación hasta ahora, y cambiar de tutora legal se siente como cambiar de bando. Esto le provoca un choque moral y cierto conflicto interior. También está confundida sobre qué debe hacer con el vínculo que aún tiene con Eden Foundry. Anticipa que sus perseguidores podrían intentar recuperarla, pero no está segura de ello."
+        ]
+      }
+    },
+    {
+      "id": "abilities",
+      "title": "Habilidades",
+      "paras": [
+        "El **Complejo Génesis** (ジェネシス・コンプレックス, *Jeneshisu Konpurekkusu*) es el nombre colectivo de todos los poderes de Ren. Eden Foundry lo creó mediante bioingeniería. El nombre hace referencia a la manera en que fue creada. Sus poderes están plenamente desarrollados, aunque su cuerpo aún está creciendo."
+      ],
+      "children": [
+        {
+          "id": "super-soldier-physiology",
+          "title": "Fisiología de supersoldado",
+          "paras": [
+            "Ren es una supersoldado. Eden Foundry diseñó su cuerpo para un rendimiento máximo, muy por encima del de un humano normal."
+          ],
+          "list": [
+            "**Fuerza:** Sobrehumana, de rango A en su estado base. En Genesis Surge se vuelve mucho más pronunciada y masiva, y alcanza el rango S-.",
+            "**Velocidad y agilidad:** De rango A. Es ágil.",
+            "**Aguante:** Excepcional (A+). Su cuerpo está adaptado para mantener un ritmo de trabajo muy alto durante mucho tiempo.",
+            "**Durabilidad:** Tiene una resistencia masiva. Soporta caídas e impactos contundentes. Puede sobrevivir a explosiones pequeñas, como granadas o minas, aunque la dejan gravemente herida.",
+            "**Sentidos:** Sus tímpanos pueden soportar frecuencias altas. Puede oír a través de fuego intenso de armas sin protección y seguir oyendo bien. No se deslumbra con facilidad.",
+            "**Manipulación morfológica:** Ren puede alterar la forma de su cuerpo de manera temporal y en un grado moderado. No es una cambiaformas. Remodela su propia estructura y no adopta otra forma."
+          ]
+        },
+        {
+          "id": "genesis-surge",
+          "title": "Genesis Surge",
+          "kanji": "ジェネシス・サージ, Jeneshisu Sāji",
+          "paras": [
+            "Ren puede elevar temporalmente sus capacidades físicas por encima de su nivel pasivo base. Su fuerza alcanza el rango S- y su velocidad alcanza A+. Su cuerpo también puede emitir energía en un grado limitado. El estado es costoso de mantener, y no puede sostenerlo indefinidamente. Cuando termina, queda drenada de reservas. Su rendimiento puede caer hasta el rango B hasta que se recupere con buena alimentación y descanso."
+          ]
+        },
+        {
+          "id": "bubble-generation",
+          "title": "Generación de burbujas",
+          "paras": [
+            "Sus creadores le dieron este poder como regalo de cumpleaños tras ver cuánto le gustaban las burbujas. Crea burbujas de energía idénticas a las burbujas de jabón. Son inofensivas y no pueden usarse para atacar. Ren las usa para distraer, esconderse, adelantarse a sus oponentes y obtener pequeñas ventajas."
+          ]
+        },
+        {
+          "id": "assimilation",
+          "title": "Asimilación",
+          "paras": [
+            "La asimilación es el más inusual de los poderes de Ren. Le permite absorber temporalmente a humanos vivos en su cuerpo y liberarlos más tarde. El efecto es totalmente reversible. Se usa para contener, capturar y rescatar personas."
+          ],
+          "children": [
+            {
+              "id": "assimilation-process",
+              "title": "Proceso",
+              "paras": [
+                "Para empezar, Ren debe mantener al objetivo en contacto corporal directo durante un par de segundos. El objetivo puede reaccionar durante ese tiempo e intentar detenerla. Cuando el proceso se completa, la persona desaparece y se reorganiza dentro de su cuerpo. Ella almacena su biología exacta para poder restaurarla limpiamente cuando la libera. La persona permanece inconsciente todo el tiempo, y Ren no puede leer sus recuerdos."
+              ]
+            },
+            {
+              "id": "assimilation-objects",
+              "title": "Objetos e interrupción",
+              "paras": [
+                "La asimilación funciona correctamente solo con humanos vivos. Un objeto aislado no puede absorberse. Su cuerpo lo rechaza como mecanismo de defensa, por lo que se daña, pierde su información y se descompone a nivel molecular antes de ser expulsado. Los objetos que lleva un objetivo, como la ropa y el equipo, también son rechazados. Cambian de estado como si fueran a ser absorbidos, pero no lo son, y acaban reorganizados a su alrededor. Esto le permite mantener intactas las pertenencias de un aliado o de un civil.",
+                "Si Ren rompe el contacto antes de que termine el proceso, la persona es reubicada en el espacio a su alrededor. Queda estructuralmente sin cambios. Esto puede darle al objetivo la oportunidad de escapar. Ren también puede usar el mismo efecto para reubicar y despojar el equipo de un objetivo, lo que lo desarma."
+              ]
+            },
+            {
+              "id": "assimilation-limits",
+              "title": "Límites",
+              "paras": [
+                "Ren puede mantener con seguridad a dos o tres personas. Cinco o seis es su máximo. Una persona con un cuerpo complejo reduce ese número. Mantener a una persona así dura aproximadamente una hora como máximo y la deja agotada. Cada persona añade masa, por lo que se vuelve más pesada y puede volverse más lenta. Su manipulación morfológica la ayuda a adaptarse, pero el peso sigue siendo un factor.",
+                "El daño se comparte. Si golpean a Ren, también golpean a la persona que lleva dentro. Normalmente es menos resistente que ella, por lo que sufre más."
+              ]
+            },
+            {
+              "id": "assimilation-uses",
+              "title": "Usos",
+              "paras": [
+                "La asimilación se usa para contención, captura, neutralización, rescate y estabilización médica. Combinada con el Soporte vital, permite a Ren mantener estable a una persona gravemente herida dentro de ella hasta que llegue la atención médica."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "life-support",
+          "title": "Soporte vital",
+          "paras": [
+            "Ren se estabiliza a sí misma y a cualquiera que asimile. Mantiene estables los signos vitales, el oxígeno y la compatibilidad inmunológica, y evita secuelas duraderas. Puede actuar como una unidad de cuidados intensivos temporal, suspendiendo el estado de una persona y mejorándolo ligeramente hasta que llegue la atención médica. Cuesta mucha energía y no sustituye a un médico."
+          ]
+        },
+        {
+          "id": "temporary-powers",
+          "title": "Poderes temporales",
+          "paras": [
+            "Mientras una persona está asimilada, Ren puede manifestar sus poderes como propios. Esto no le da dominio sobre ellos. Puede usar un poder con torpeza, evitarlo porque no sabe usarlo, o usarlo bien. El resultado varía, pero es una ventaja significativa."
+          ],
+          "list": [
+            "El cerebro inconsciente de la persona asimilada guarda el poder, por lo que no consume su capacidad. Ren lo ejecuta a través de su propio cerebro. Esto es pesado para su cuerpo, y puede sobrecargarse.",
+            "No puede absorber todo el poder de una persona. Los resultados no son acumulativos. Su velocidad o su resistencia pueden bajar por debajo de las propias, y su fuerza puede variar.",
+            "Una persona con muchos poderes o con un cuerpo muy modificado la lleva al límite. Debe evitar usar sus poderes.",
+            "Los poderes duran solo mientras la persona está asimilada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Destrezas",
+      "list": [
+        "**Inteligencia:** Ren tiene una mente rápida y curiosa. Construye estrategias en torno a sus burbujas.",
+        "**Técnica:** Está entrenada y no es una novata, pero no es una maestra del combate. Su potencial genético es alto y se recupera bien de los contratiempos. Todavía no aprovecha al máximo sus capacidades físicas. Los oponentes con técnica de rango A o S pueden explotarlo.",
+        "**Experiencia en combate:** Tiene poca experiencia en conflictos reales."
+      ]
+    },
+    {
+      "id": "stats",
+      "title": "Estadísticas",
+      "stats": true
+    },
+    {
+      "id": "equipment",
+      "title": "Equipo",
+      "paras": [
+        "Ren no tiene equipo especializado. Viste ropa común. Durante la asimilación moldea su cuerpo para mantener su ropa protegida."
+      ]
+    },
+    {
+      "id": "combat-rating",
+      "title": "Nivel de combate",
+      "paras": [
+        "Al comienzo de la serie, Ren tiene rango A en capacidad física bruta y rango B en técnica. No es invencible. Los mercenarios de élite a los que se enfrenta contrarrestan sus habilidades. Sus burbujas no son letales, y la asimilación no es un gran poder de combate por sí misma. En Genesis Surge, la fuerza de Ren alcanza el rango S-, y puede usar una fuerza masiva y proyectar energía. No puede sostenerla, y después su rendimiento puede caer bruscamente."
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "Limitaciones",
+      "list": [
+        "Su cuerpo aún se está desarrollando, y le falta experiencia usando sus poderes en conflictos reales.",
+        "El daño perforante, como balas y cuchillos, todavía puede herirla.",
+        "Genesis Surge es costoso. Después, Ren queda agotada y necesita comida y descanso para recuperarse.",
+        "La asimilación tiene límites de capacidad, un límite de tiempo para cuerpos complejos y un alto costo de energía.",
+        "La asimilación añade peso, lo que puede reducir su velocidad.",
+        "El daño se comparte con cualquiera que lleve dentro.",
+        "No domina los poderes de aquellos a quienes asimila."
+      ]
+    },
+    {
+      "id": "etymology",
+      "title": "Etimología",
+      "stub": "Esta sección es un esbozo. Los significados de los nombres a continuación son las lecturas literales de los kanji.",
+      "list": [
+        "**Ren** (蓮) significa \"loto\".",
+        "**Kamiya** (神谷) significa \"dios\" (神) y \"valle\" (谷).",
+        "**Genesis** es el alias que se le dio, una referencia a la manera en que fue creada."
+      ]
+    }
+  ],
+  "stats": {
+    "tabs": [
+      {
+        "id": "baseline",
+        "label": "Estado base",
+        "note": "Temporada 1",
+        "scale": "E – S, con modificadores + y −",
+        "cells": [
+          {
+            "k": "Poder",
+            "v": "A"
+          },
+          {
+            "k": "Velocidad",
+            "v": "A"
+          },
+          {
+            "k": "Técnica",
+            "v": "B"
+          },
+          {
+            "k": "Inteligencia",
+            "v": "A"
+          },
+          {
+            "k": "Aguante",
+            "v": "A+"
+          },
+          {
+            "k": "Cooperación",
+            "v": "C"
+          }
+        ]
+      },
+      {
+        "id": "surge",
+        "label": "Genesis Surge",
+        "note": "Temporada 1",
+        "scale": "E – S, con modificadores + y −",
+        "cells": [
+          {
+            "k": "Poder",
+            "v": "S-"
+          },
+          {
+            "k": "Velocidad",
+            "v": "A+"
+          },
+          {
+            "k": "Técnica",
+            "v": "B"
+          },
+          {
+            "k": "Inteligencia",
+            "v": "A"
+          },
+          {
+            "k": "Aguante",
+            "v": "A-"
+          },
+          {
+            "k": "Cooperación",
+            "v": "C"
+          }
+        ]
+      }
+    ]
+  },
+  "plot": [
+    {
+      "id": "prologue",
+      "title": "Prólogo: Edén",
+      "paras": [
+        "Ren fue creada en Eden Foundry mediante bioingeniería para ser una supersoldado. El programa la crió como a una niña. El personal la valoraba por su propósito, y algunos de los científicos le tomaron cariño. Cuando sus creadores vieron cuánto le gustaban las burbujas, le dieron el poder de crearlas como regalo de cumpleaños. Takara Shin, un afiliado con influencia política y militar, se interesó por ella. No tuvo parte en su crianza. Intentó usar su poder sobre ella, y ella lo encontró invasivo."
+      ],
+      "spoiler": {
+        "title": "¡Spoilers a continuación!",
+        "text": [
+          "Suzuki Rin, un chico nacido sin poderes en una familia de héroes, fue de acampada para entrenar. Se perdió y entró por error en una base de Eden Foundry, donde encontró a Ren por casualidad. Se hicieron amigos en secreto. En ese momento, Eden Foundry desarrollaba un suero de supersoldado que Shin quería para sí.",
+          "Shin estaba en la base con dos mercenarios. Presionó al programa e intentó capturar a Rin, lo que dio lugar a una persecución. Durante ella se neutralizó un sistema de seguridad, y Rin quedó gravemente herido. Al ver su determinación, Ren robó una dosis del suero de la instalación y se la dio. No sabía si era seguro.",
+          "Ren entonces asimiló a Rin para protegerlo. Usó sus habilidades de soporte vital para mantenerlo estable mientras buscaba ayuda médica. Escaparon porque eran más rápidos, con algo de suerte, y porque los poderes de Ren los sacaron adelante por un estrecho margen. También activaron las alarmas de seguridad y armaron un alboroto, que atrajo la atención de los héroes.",
+          "Los héroes y la seguridad nacional los tomaron a ambos bajo custodia. Rin recibió atención médica y fue retenido por allanamiento, pero no fue encarcelado. Por ser menores de edad, ambos fueron protegidos y trasladados al Instituto Fairhaven, una escuela de máxima seguridad que entrena a héroes de élite y los mantiene bajo vigilancia. Shin quería la sangre de Rin para obtener el suero y lo veía como una amenaza que eliminar. Quería a Ren viva y recuperada."
+        ]
+      }
+    },
+    {
+      "id": "background",
+      "title": "Antecedentes",
+      "stub": "Este artículo es un esbozo. El resumen completo de la trama se añadirá pronto.",
+      "paras": [
+        "Ren fue creada en un laboratorio por Eden Foundry, un programa secreto que realizaba experimentos militares ilegales, como parte de un esfuerzo por diseñar supersoldados mediante la manipulación genética directa de un cigoto humano. El proyecto se llevó a cabo principalmente en Japón, en colaboración internacional."
+      ],
+      "children": [
+        {
+          "id": "legal-status",
+          "title": "Situación legal",
+          "spoiler": {
+            "title": "¡Spoilers a continuación!",
+            "text": "Ren tiene nombre y ciudadanía japonesa, registrados por Eden Foundry. Por eso, el gobierno no puede clasificarla simplemente como un experimento ni como una persona sin derechos, y no puede confinarla. Además es menor de edad, lo que añade más protección legal. Esta es parte de la razón por la que termina en el Instituto Fairhaven: otras opciones probablemente habrían provocado un problema legal internacional."
+          }
+        },
+        {
+          "id": "predecessors",
+          "title": "Predecesores",
+          "spoiler": {
+            "title": "¡Spoilers a continuación!",
+            "text": "Antes de Ren, Eden Foundry creó a otros dos supersoldados: Adam, el primer varón, y Eve, la primera mujer. Eve se rebeló y escapó, se cambió el nombre a Lilith y ganó influencia política, mientras que Adam se quedó en Eden Foundry. Debido a este precedente, Ren fue criada con más calidez, con más vínculos y cuidados, para evitar un desenlace similar. Su poder de burbujas se le dio en parte para ganarse su lealtad. Resulta irónico que Ren también escape al final, aunque por motivos distintos."
+          }
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-family",
+      "title": "Familia",
+      "children": [
+        {
+          "id": "kamiya-gen",
+          "name": "Kamiya Gen",
+          "kanji": "神谷 源",
+          "paras": [
+            "Kamiya Gen es el padre adoptivo de Ren. Figura registrado como su padre legal y fue anteriormente su tutor legal, antes del Instituto Fairhaven."
+          ]
+        },
+        {
+          "id": "yuka-takashi",
+          "name": "Yuka Takashi",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Yuka Takashi es la directora del Instituto Fairhaven y la tutora legal actual de Ren."
+          ]
+        },
+        {
+          "id": "eden-scientists",
+          "name": "Científicos de Eden Foundry",
+          "paras": [
+            "Los científicos que crearon a Ren. Ya no está con ellos."
+          ]
+        },
+        {
+          "id": "unknown-family",
+          "name": "Familia biológica",
+          "paras": [
+            "Ren fue creada a partir de gametos humanos reales, pero se desconoce la identidad de sus padres biológicos. Puede tener hermanos biológicos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rel-friends",
+      "title": "Amigos/Aliados",
+      "children": [
+        {
+          "id": "suzuki-rin",
+          "name": "Suzuki Rin",
+          "paras": [
+            "Suzuki Rin es el protagonista masculino de la serie. Nació sin poderes."
+          ]
+        },
+        {
+          "id": "kazama-lilith",
+          "name": "Kazama Lilith",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": []
+        },
+        {
+          "id": "akira",
+          "name": "Akira Akashi",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Akira Akashi es hermano gemelo de Kenji Akashi."
+          ]
+        },
+        {
+          "id": "kenji-akashi",
+          "name": "Kenji Akashi",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Kenji Akashi es hermano gemelo de Akira Akashi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rel-class",
+      "title": "Clase 1-1",
+      "paras": [
+        "Los estudiantes de la Clase 1-1: siete chicos y siete chicas."
+      ],
+      "table": {
+        "columns": [
+          "#",
+          "Nombre",
+          "Género"
+        ],
+        "rows": [
+          {
+            "n": 1,
+            "name": "Arai Kotone",
+            "g": "F",
+            "kanji": "荒井 琴音",
+            "link": "arai-kotone"
+          },
+          {
+            "n": 2,
+            "name": "Ishida Sōma",
+            "g": "M",
+            "kanji": "石田 颯真",
+            "link": "ishida-soma"
+          },
+          {
+            "n": 3,
+            "name": "Kamiya Ren",
+            "g": "F",
+            "kanji": "神谷 蓮"
+          },
+          {
+            "n": 4,
+            "name": "Kisaragi Yui",
+            "g": "F",
+            "kanji": "如月 結衣",
+            "link": "kisaragi-yui"
+          },
+          {
+            "n": 5,
+            "name": "Kurosawa Hiroto",
+            "g": "M",
+            "kanji": "黒澤 大翔",
+            "link": "kurosawa-hiroto"
+          },
+          {
+            "n": 6,
+            "name": "Sakamoto Ryūnosuke",
+            "g": "M",
+            "kanji": "坂本 龍之介",
+            "link": "sakamoto-ryunosuke"
+          },
+          {
+            "n": 7,
+            "name": "Suzuki Rin",
+            "g": "M",
+            "link": "suzuki-rin"
+          },
+          {
+            "n": 8,
+            "name": "Tsukishiro Mio",
+            "g": "F",
+            "kanji": "月城 澪",
+            "link": "tsukishiro-mio"
+          },
+          {
+            "n": 9,
+            "name": "Hayashi Kōki",
+            "g": "M",
+            "kanji": "林 光輝",
+            "link": "hayashi-koki"
+          },
+          {
+            "n": 10,
+            "name": "Fujimori Nanami",
+            "g": "F",
+            "kanji": "藤森 七海",
+            "link": "fujimori-nanami"
+          },
+          {
+            "n": 11,
+            "name": "Mizuki Haruka",
+            "g": "F",
+            "kanji": "水城 遥",
+            "link": "mizuki-haruka"
+          },
+          {
+            "n": 12,
+            "name": "Minase Itsuki",
+            "g": "M",
+            "kanji": "水無瀬 樹",
+            "link": "minase-itsuki"
+          },
+          {
+            "n": 13,
+            "name": "Elena Hartmann",
+            "g": "F",
+            "link": "elena-hartmann"
+          },
+          {
+            "n": 14,
+            "name": "Daniel Whitmore",
+            "g": "M",
+            "link": "daniel-whitmore"
+          }
+        ]
+      },
+      "children": [
+        {
+          "id": "arai-kotone",
+          "name": "Arai Kotone",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Arai Kotone es estudiante de la Clase 1-1."
+          ],
+          "kanji": "荒井 琴音"
+        },
+        {
+          "id": "ishida-soma",
+          "name": "Ishida Sōma",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Ishida Sōma es estudiante de la Clase 1-1."
+          ],
+          "kanji": "石田 颯真"
+        },
+        {
+          "id": "kisaragi-yui",
+          "name": "Kisaragi Yui",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Kisaragi Yui es estudiante de la Clase 1-1."
+          ],
+          "kanji": "如月 結衣"
+        },
+        {
+          "id": "kurosawa-hiroto",
+          "name": "Kurosawa Hiroto",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Kurosawa Hiroto es estudiante de la Clase 1-1."
+          ],
+          "kanji": "黒澤 大翔"
+        },
+        {
+          "id": "sakamoto-ryunosuke",
+          "name": "Sakamoto Ryūnosuke",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Sakamoto Ryūnosuke es estudiante de la Clase 1-1."
+          ],
+          "kanji": "坂本 龍之介"
+        },
+        {
+          "id": "tsukishiro-mio",
+          "name": "Tsukishiro Mio",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Tsukishiro Mio es estudiante de la Clase 1-1."
+          ],
+          "kanji": "月城 澪"
+        },
+        {
+          "id": "hayashi-koki",
+          "name": "Hayashi Kōki",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Hayashi Kōki es estudiante de la Clase 1-1."
+          ],
+          "kanji": "林 光輝"
+        },
+        {
+          "id": "fujimori-nanami",
+          "name": "Fujimori Nanami",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Fujimori Nanami es estudiante de la Clase 1-1."
+          ],
+          "kanji": "藤森 七海"
+        },
+        {
+          "id": "mizuki-haruka",
+          "name": "Mizuki Haruka",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Mizuki Haruka es estudiante de la Clase 1-1."
+          ],
+          "kanji": "水城 遥"
+        },
+        {
+          "id": "minase-itsuki",
+          "name": "Minase Itsuki",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Minase Itsuki es estudiante de la Clase 1-1."
+          ],
+          "kanji": "水無瀬 樹"
+        },
+        {
+          "id": "elena-hartmann",
+          "name": "Elena Hartmann",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Elena Hartmann es estudiante de la Clase 1-1."
+          ]
+        },
+        {
+          "id": "daniel-whitmore",
+          "name": "Daniel Whitmore",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Daniel Whitmore es estudiante de la Clase 1-1."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rel-enemies",
+      "title": "Enemigos",
+      "children": [
+        {
+          "id": "takara-shin",
+          "name": "Takara Shin",
+          "paras": [
+            "Takara Shin es un afiliado con influencia política y militar y el principal antagonista de la primera temporada."
+          ]
+        }
+      ],
+      "paras": [
+        "Tsuchiya Adam y los demás miembros de la [[rel-paragon|División Paragon]] también son sus enemigos."
+      ]
+    },
+    {
+      "id": "rel-paragon",
+      "title": "División Paragon",
+      "paras": [
+        "La División Paragon es un grupo militar privado de élite y exclusivo, creado para operar a nivel S en operaciones difíciles. Está dirigido por Tsuchiya Adam y trabaja para Takara Shin. Sus miembros proceden de Asia y Europa. El grupo tiene vínculos con Eden Foundry, políticos y corporaciones."
+      ],
+      "children": [
+        {
+          "id": "adam",
+          "name": "Tsuchiya Adam",
+          "paras": [
+            "Tsuchiya Adam es el primer supersoldado varón creado mediante manipulación genética de un cigoto humano. Es de rango S y dirige la División Paragon, un escuadrón de élite de una empresa militar privada (PMC) que trabaja para Takara Shin, y que impulsa el antagonismo en esta parte de la historia."
+          ]
+        },
+        {
+          "id": "leon-richer",
+          "name": "Leon Richer",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Leon Richer es un antagonista. Es miembro de la División Paragon."
+          ]
+        },
+        {
+          "id": "han-jiahao",
+          "name": "Han Jiahao",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Han Jiahao es miembro de la División Paragon, el escuadrón dirigido por Tsuchiya Adam."
+          ]
+        },
+        {
+          "id": "takeda-jun",
+          "name": "Takeda Jun",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Takeda Jun es miembro de la División Paragon, el escuadrón dirigido por Tsuchiya Adam."
+          ]
+        },
+        {
+          "id": "dmitri-voss",
+          "name": "Dmitri Voss",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Dmitri Voss es miembro de la División Paragon, el escuadrón dirigido por Tsuchiya Adam."
+          ]
+        },
+        {
+          "id": "bastian-mercer",
+          "name": "Bastian Mercer",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Bastian Mercer es miembro de la División Paragon, el escuadrón dirigido por Tsuchiya Adam."
+          ]
+        },
+        {
+          "id": "aiko-sanada",
+          "name": "Aiko Sanada",
+          "stub": "Los detalles de este personaje se añadirán pronto.",
+          "paras": [
+            "Aiko Sanada es miembro de la División Paragon, el escuadrón dirigido por Tsuchiya Adam."
+          ]
+        }
+      ]
+    }
+  ],
+  "gallery": {
+    "tabs": [
+      {
+        "id": "anime",
+        "label": "Anime",
+        "items": [
+          {
+            "src": "assets/img/ren-fairhaven-anime.jpg",
+            "caption": "Ren con su uniforme del Instituto Fairhaven",
+            "light": true
+          }
+        ]
+      },
+      {
+        "id": "manga",
+        "label": "Manga",
+        "items": [
+          {
+            "src": "assets/img/ren-fairhaven-manga.jpg",
+            "caption": "Ren con su uniforme del Instituto Fairhaven",
+            "light": true
+          }
+        ]
+      }
+    ]
+  }
+}
